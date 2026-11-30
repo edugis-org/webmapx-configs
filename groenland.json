@@ -7809,6 +7809,7 @@
         "type": "raster",
         "source": "albedo-zomermeting-source",
         "metadata": {
+          "swatch": "#dde131",
           "title": "Albedo zomermeting",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=July 2018 albedo (1km)&FORMAT=image/png&STYLE=default",
           "abstract": "Gemiddelde breedband planaire albedo voor juli 2018, afgeleid van het Ocean and Land Colour Instrument (OLCI) aan boord van de Europese Unie Copernicus Sentinel-3A satelliet. Albedo heeft een waarde variërend van 0-1 die de hoeveelheid invallende zonnestraling weergeeft die van het oppervlak wordt gereflecteerd. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -7825,6 +7826,7 @@
         "type": "raster",
         "source": "albedo-zomermeting-1-jaar-later-source",
         "metadata": {
+          "swatch": "#d1de36",
           "title": "Albedo zomermeting 1 jaar later",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=July 2019 albedo (1km)&FORMAT=image/png&STYLE=default",
           "abstract": "Gemiddelde breedband planaire albedo voor juli 2019, afgeleid van het Ocean and Land Colour Instrument (OLCI) aan boord van de Europese Unie Copernicus Sentinel-3A satelliet. Albedo heeft een waarde variërend van 0-1 die de hoeveelheid invallende zonnestraling weergeeft die van het oppervlak wordt gereflecteerd. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -7841,6 +7843,7 @@
         "type": "raster",
         "source": "ground-temperature-2000-2016-10km-source",
         "metadata": {
+          "swatch": "#f8fafb",
           "title": "Ground temperature 2000-2016 (10km)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Ground temperature 2000-2016 (10km)&FORMAT=image/png&STYLE=default",
           "abstract": "Gemiddelde jaarlijkse bodemtemperatuur in graden Celsius. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -7857,6 +7860,7 @@
         "type": "raster",
         "source": "permafrost-probability-10km-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAZElEQVR4AXzKOwqAMBAA0WSNn8pCxDIgBAQLC29hY+u1JaQRApai2AsRdz3BZtp5sO3jIiIBSjlHvgAimrwfGg7Bg+owxl4syCVWjvqMBWXy3vWpUhaAwC4E0bKggG/V2joO/AAAAP//kmRZGQAAAAZJREFUAwBoqxrUrE7qFQAAAABJRU5ErkJggg==",
           "title": "Permafrost probability (10km)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Permafrost probability (10km)&FORMAT=image/png&STYLE=default",
           "abstract": "Waarschijnlijkheid van permafrost (fractiewaarden van 0 tot 1) toegekend aan elk rastercel met een gemiddelde jaarlijkse bodemtemperatuur (MAGT) < 0°C. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -7873,6 +7877,7 @@
         "type": "raster",
         "source": "bedrock-elevation-150m-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAABBUlEQVR4ARyNTSgEcRyGn/n/x57VbMbHUpKktGnTnpSi3NWSyIGLksMWc5CLk4s4cECtOyXKyWEp2bIlhznIR0nr4CLstgeTnZ2fGYen9/K876vO8ttS8Qr/lL1rifisXsnlTU7mlsZF3bnP1P06CiNEQZSmYiDVi7M4jdraPyQzu0qh6FIqvVP5rqIMAxHBbraIKty6j0zOrzGSyXJ0eoFf84mkr49ymKGiDUUsZmKamqeXN87zRQiEndwxSgLo7+vm5GCdwXSSFtsilexBa83oUBrlLEyxu7FMR7vN3qbDSnaGRKIpHBC6OttQE2PDWPFGauFvgzbxg4D7h1e8n19a7Th/AAAA///f83KCAAAABklEQVQDAAHXYl3ECQvSAAAAAElFTkSuQmCC",
           "title": "Hoogte moedergesteente (150m)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Bedrock elevation (150m)&FORMAT=image/png&STYLE=default",
           "abstract": "Hoogte van het moedergesteente in meters met een resolutie van 150m. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -7889,6 +7894,7 @@
         "type": "raster",
         "source": "surface-elevation-150m-source",
         "metadata": {
+          "swatch": "#dbc994",
           "title": "Oppervlaktehoogte (150m)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Surface elevation (150m)&FORMAT=image/png&STYLE=default",
           "abstract": "Oppervlaktehoogte in meters. Databron: GIMP DEM v2.1  https://icefuture.org/bedmachine-greenland/. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -7905,6 +7911,7 @@
         "type": "raster",
         "source": "ice-thickness-150m-source",
         "metadata": {
+          "swatch": "#a9d9e0",
           "title": "IJsdikte (resolutie 150 m x 150 m)",
           "attributes": {
             "translations": [
@@ -7930,6 +7937,7 @@
         "type": "raster",
         "source": "ice-column-thickness-rate-of-change-2003-2019-5km-source",
         "metadata": {
+          "swatch": "#f0ebeb",
           "title": "Snelheidverandering ijskolomdikte 2003-2019 (5km)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Ice column thickness rate of change 2003-2019 (5km)&FORMAT=image/png&STYLE=default",
           "abstract": "Geschatte veranderingssnelheid van de ijskolomdikte in meters per jaar op basis van gegevens van NASA's ICESat en ICESat-2 satellieten. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -7946,6 +7954,7 @@
         "type": "raster",
         "source": "land-ice-surface-velocity-2019-2020-250m-source",
         "metadata": {
+          "swatch": "#419871",
           "title": "Landijs oppervlaktesnelheid. 2019-2020 (250m)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Land ice surface velocity 2019-2020 (250m)&FORMAT=image/png&STYLE=default",
           "abstract": "Grootte van de horizontale ijsbeweging in meters per dag. Data is niet gemaskeerd tot de ijsplaatgrens. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -7962,6 +7971,7 @@
         "type": "raster",
         "source": "land-ice-surface-vertical-velocity-2019-2020-250m-source",
         "metadata": {
+          "swatch": "#e5dece",
           "title": "Verticale snelheid van het landijsoppervlak 2019-2020 (250m)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Land ice surface vertical velocity 2019-2020 (250m)&FORMAT=image/png&STYLE=default",
           "abstract": "Vertical ice velocity in meters per day. Data is not masked to\nice sheet boundary.\n\nOpen Layer Properties and select the Metadata tab for more information.",
@@ -7978,6 +7988,7 @@
         "type": "raster",
         "source": "likely-basal-thermal-state-june-23-1993-april-26-2013-5km-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAw0lEQVR4AYSOv4vBcRzGX9/3OXeddMo5dXWmr7tyJwalZKDYZGIw+BeUbGTyJxhYrUrZ/Ad2k8VGYRGRH33l40dWvHqe7VXPI8/5trpX4QEiGpzCLaSbC9HI+LC+PF2cqG7n12Eh6LJxRjxOKwnPJ8k/J++vJspxnVJMp57658fxhiil0JYraikvg2KEwLeN0XzDbG2cZDcyzBbou8JMKlXM1zNp/xer3Z5mb4wsWh2UYZznOGy29KdL7BYzUfcHJk3jCAAA//+zpla6AAAABklEQVQDAM6MPqBfzKgqAAAAAElFTkSuQmCC",
           "title": "Bevroren/ontdooide toestand van de basis van de ijskap",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Likely basal thermal state June 23 1993 - April 26 2013 (5km)&FORMAT=image/png&STYLE=default",
           "abstract": "Waarschijnlijke bevroren/ontdooide toestand van de basis van de Groenlandse IJskap. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -7994,6 +8005,7 @@
         "type": "raster",
         "source": "annual-mean-temperature-at-2m-1958-2019-1km-source",
         "metadata": {
+          "swatch": "#3d4b88",
           "title": "Gemiddelde jaartemperatuur op 2m hoogte(1km)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Annual mean temperature at 2m 1958-2019 (1km)&FORMAT=image/png&STYLE=default",
           "abstract": "Gemiddelde jaarlijkse temperatuur op 2m in graden Kelvin van RACMO2 (Regional Atmospheric Climate Model) voor de periode 1958-2019. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -8010,6 +8022,7 @@
         "type": "raster",
         "source": "ice-surface-topography-1km-source",
         "metadata": {
+          "swatch": "#8ed444",
           "title": "Oppervlaktehoogte van de ijsplaat (1km)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Ice surface topography (1km)&FORMAT=image/png&STYLE=default",
           "abstract": "Oppervlaktehoogte van de ijsplaat in meters, opgeschaald van het Greenland Mapping Project (GIMP) Digitaal Hoogtemodel. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -8026,6 +8039,7 @@
         "type": "raster",
         "source": "annual-mean-wind-speed-1958-2019-5km-source",
         "metadata": {
+          "swatch": "#25878d",
           "title": "Gemiddelde jaarlijkse windsnelheid (5km)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Annual mean wind speed 1958-2019 (5km)&FORMAT=image/png&STYLE=default",
           "abstract": "Gemiddelde jaarlijkse windsnelheid 1958-2019 (5km) in meters per seconde uit Regional Atmospheric Climate Model (RACMO2) tussen 1958-2019. Open Layer Properties and select the Metadata tab for more information.",
@@ -8042,6 +8056,7 @@
         "type": "raster",
         "source": "total-precipitation-1958-2019-1km-source",
         "metadata": {
+          "swatch": "#e9dfc5",
           "title": "Neerslag (totaal)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Total precipitation 1958-2019 (1km)&FORMAT=image/png&STYLE=default",
           "abstract": "Gemiddelde jaarlijkse totale neerslag in millimeter water equivalent (mm w.e.) van RACMO2 voor de periode 1958-2019, die de gehele ijsplaat en perifere ijskappen beslaat. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -8058,6 +8073,7 @@
         "type": "raster",
         "source": "sneeuwval-source",
         "metadata": {
+          "swatch": "#e0e7f0",
           "title": "Snowfall 1958-2019 (1km)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Snowfall 1958-2019 (1km)&FORMAT=image/png&STYLE=default",
           "abstract": "Gemiddelde jaarlijkse sneeuwval in millimeters water equivalent (mm w.e.) van RACMO2 voor de periode 1958-2019, die de gehele ijsplaat en perifere ijskappen beslaat. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -8074,6 +8090,7 @@
         "type": "raster",
         "source": "snowmelt-1958-2019-1km-source",
         "metadata": {
+          "swatch": "#440154",
           "title": "Sneeuwsmelting (1km)",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Snowmelt 1958-2019 (1km)&FORMAT=image/png&STYLE=default",
           "abstract": "Gemiddelde jaarlijkse sneeuwsmelting in millimeters water equivalent (mm w.e.) van RACMO2.3p2 voor de periode 1958-2019, die de gehele ijsplaat en perifere ijskappen beslaat. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -8090,6 +8107,7 @@
         "type": "raster",
         "source": "runoff-1958-2019-1km-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAxElEQVR4AWyKzQoBYRiFj/fzLdQYPyUrNhTlZ2OBUsRCU0qKvQuwsnADVm5Azd3YWaAsFBsrC2WhaUwaPzPjy2IWzNs59Z5zHlLUyaqeH9stGqjwODoakd0jEQa4v+qxg4a15d7MMgfhYKGBXv4XorMZ2FoykS0FQGCVP0B/StzSCT4SZr6uAEjYFb3vXJMyt5dRjAGy1Gmi33ZX8dCstDikkperGWdwoiEQo5HoXdH8lJuuN+k410TH/QDn9TIUWaSvPgAAAP//tCqIxAAAAAZJREFUAwAlcSyHPlBLKAAAAABJRU5ErkJggg==",
           "title": "Afvoer",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Runoff 1958-2019 (1km)&FORMAT=image/png&STYLE=default",
           "abstract": "Gemiddelde jaarlijkse afvoer in millimeters water equivalent (mm w.e.) van RACMO2.3p2 voor de periode 1958-2019, die de gehele ijsplaat en perifere ijskappen beslaat. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -8106,6 +8124,7 @@
         "type": "raster",
         "source": "snow-drift-erosion-1958-2019-1km-source",
         "metadata": {
+          "swatch": "#edeced",
           "title": "Stuifsneeuwerosie",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Snow drift erosion 1958-2019 (1km)&FORMAT=image/png&STYLE=default",
           "abstract": "Gemiddelde jaarlijkse stuifsneeuwerosie in millimeters water equivalent (mm w.e.) van RACMO2 voor de periode 1958-2019, die de gehele ijsplaat en perifere ijskappen beslaat. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -8122,6 +8141,7 @@
         "type": "raster",
         "source": "sublimation-1958-2019-1km-source",
         "metadata": {
+          "swatch": "#dfe0dc",
           "title": "Sublimatie",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Sublimation 1958-2019 (1km)&FORMAT=image/png&STYLE=default",
           "abstract": "Sublimatie: ijs vervluchtigt direct naar damp (slaat vloeibare fase over). Gemiddelde jaarlijkse sublimatie in millimeters water equivalent (mm w.e.) van RACMO2.3p2 voor de periode 1958-2019, die de gehele ijsplaat en perifere ijskappen beslaat. Open de laageigenschappen en selecteer het tabblad Metadata voor meer informatie.",
@@ -8418,6 +8438,7 @@
         "type": "raster",
         "source": "surface-elevation-change-2015-2019-source",
         "metadata": {
+          "swatch": "#ffe4d9",
           "title": "Verandering hoogteligging ijs 2015-2019",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Surface elevation change 2015-2019&FORMAT=image/png&STYLE=default",
           "abstract": "Snelheid van verandering in oppervlaktehoogte in meters per jaar. Open de eigenschappen van de laag en selecteer het tabblad Metadata voor meer informatie.",
@@ -8434,6 +8455,7 @@
         "type": "raster",
         "source": "future-ice-sheet-coverage-for-rcp-2-6-scenario-for-the-year-3007-1-8km-source",
         "metadata": {
+          "swatch": "#eafdfd",
           "title": "Toekomstige ijskapbedekking, RCP 2.6 scenario, jaar 3007",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Future ice sheet coverage for RCP 2.6 scenario for the year 3007 (1.8km)&FORMAT=image/png&STYLE=default",
           "abstract": "RCP scenario's: https://nl.wikipedia.org/wiki/RCP_scenario%27s  Gedeelte van een rastercel bedekt met ijs (gegrond of drijvend) in het jaar 3007. Waarden van 16% of lager zijn gemaskeerd. Open de eigenschappen van de laag en selecteer het tabblad Metadata voor meer informatie.",
@@ -8450,6 +8472,7 @@
         "type": "raster",
         "source": "future-ice-sheet-coverage-for-rcp-4-5-scenario-for-the-year-3007-1-8km-source",
         "metadata": {
+          "swatch": "#eafdfd",
           "title": "Toekomstige ijskapbedekking, RCP 4.5 scenario, jaar 3007",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Future ice sheet coverage for RCP 4.5 scenario for the year 3007 (1.8km)&FORMAT=image/png&STYLE=default",
           "abstract": "RCP scenario's: https://nl.wikipedia.org/wiki/RCP_scenario%27s  Gedeelte van een rastercel bedekt met ijs (gegrond of drijvend) in het jaar 3007. Waarden van 16% of lager zijn gemaskeerd. Open de eigenschappen van de laag en selecteer het tabblad Metadata voor meer informatie.",
@@ -8466,6 +8489,7 @@
         "type": "raster",
         "source": "future-ice-sheet-coverage-for-rcp-8-5-scenario-for-the-year-3007-1-8km-source",
         "metadata": {
+          "swatch": "#3b468a",
           "title": "Toekomstige ijskapbedekking, RCP 8.5 scenario, jaar 3007",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Future ice sheet coverage for RCP 8.5 scenario for the year 3007 (1.8km)&FORMAT=image/png&STYLE=default",
           "abstract": "RCP scenario's: https://nl.wikipedia.org/wiki/RCP_scenario%27s  Gedeelte van een rastercel bedekt met ijs (gegrond of drijvend) in het jaar 3007. Waarden van 16% of lager zijn gemaskeerd. Open de eigenschappen van de laag en selecteer het tabblad Metadata voor meer informatie.",
@@ -8482,6 +8506,7 @@
         "type": "raster",
         "source": "depth-400m-source",
         "metadata": {
+          "swatch": "#ffffff",
           "title": "Diepte",
           "legendurl": "http://map.edugis.nl/cgi-bin/qgis_mapserv.fcgi?dpi=90&map=data%2Feduqgis%2Ffiles%2Fgroenland%2Fqgreenland.qgs&&SERVICE=WMS&VERSION=1.1.1&REQUEST=GetLegendGraphic&LAYER=Depth (400m)&FORMAT=image/png&STYLE=default",
           "abstract": "Bathymetrische hoogte in meters. De hoogtes kunnen worden beschouwd als relatief ten opzichte van het gemiddelde zeeniveau. Echter, in sommige ondiepe watergebieden bevatten het raster gegevens van bronnen met een ander verticaal referentiepunt dan het gemiddelde zeeniveau. Open de eigenschappen van de laag en selecteer het tabblad Metadata voor meer informatie.",
@@ -8499,6 +8524,7 @@
         "source": "hoogteahn-new-20231210-source",
         "minzoom": 0,
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAnUlEQVR4AazNoQrCUBSA4XOu14toEecFBxZBDUabyeQTCGIwCQaDTRBfQIvBaLOsDJRp8Dl8gcVhEsTBGBu7nNVtZWV//uBnkFMBoPFaTKW52WnW+iCfq2X2yLir31T1fxQY7PGnXaS5nSURK/m1qK2/8Ty+wmRk8M7g0U0B9eFhJazTsEx0ajpo9G0rDcgjx22pewD4FTDvCbCTIAYAAP//sfTyoQAAAAZJREFUAwDv2CvKtiWITwAAAABJRU5ErkJggg==",
           "legendurl": "https://mapserver.edugis.nl/legends/nederland/ahn-nederland1.png",
           "getFeatureInfoUrl": "https://tiles.edugis.nl/mapproxy/ahn_pdok/service?layers=dsm_05m&query_layers=dsm_05m&service=WMS&request=GetFeatureInfo&version=1.1.1",
           "getFeatureInfoFormat": "application/json",
@@ -8545,6 +8571,7 @@
           }
         ],
         "metadata": {
+          "swatch": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%23eaf0f5%22%2F%3E%3Cpath%20d%3D%22M0%2014%206%205.5%2010%2014Z%22%20fill%3D%22%23b6c2cd%22%2F%3E%3Cpath%20d%3D%22M6%205.5%208%209.5%204%209.5Z%22%20fill%3D%22%23fbfdff%22%2F%3E%3Cpath%20d%3D%22M7%2014%2011.5%207%2016%2014Z%22%20fill%3D%22%238b98a5%22%2F%3E%3Cpath%20d%3D%22M11.5%207%2013.2%209.7%209.8%209.7Z%22%20fill%3D%22%23fbfdff%22%2F%3E%3C%2Fsvg%3E",
           "title": "Reliefschaduw (2D)",
           "terrain": false,
           "label": "Reliefschaduw (2D)"
@@ -8556,6 +8583,7 @@
         "type": "raster",
         "source": "kea-kansenkaart-gevolgbeperking-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAABFElEQVR4AQAIAff+AgAAAAD//wACpnnMeKGM1MOPc8GZpXe3R29v4duItHvqAgAAAACNp78mBA4HNAfa/OkhJgkCCCUJI80b6fqnx2KOAgAAAAAt9AONALj9Lw0Q2DTk8gVF/REP4SwJCdJyDve+ApWTxFf91hQMEj8D+9gxBwYOHODrDAH7M0/SAaAc+P1JAv4a+GHgAe/r3DfBAiMfxv0ZENwQ8sgKXPsN91X54AQXAgD4CN8gLAH/IwAW+hf+1f/M1RQKBKAMDwACBDz61gg/Au4GDQP8BOLz9ewp3Pjlgsn2yT/t20f75QDJDe7xY/W+Aj0TxNy88DkLBt8E9/fvAucyVOvLJCH20gRv2QwVIfmeAAAA//+bNhx5AAAABklEQVQDADhddy8sNtSrAAAAAElFTkSuQmCC",
           "getFeatureInfoUrl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetFeatureInfo&styles=&layers=Kansenkaart_Gevolgbeperking&query_layers=Kansenkaart_Gevolgbeperking",
           "getFeatureInfoFormat": "application/vnd.ogc.gml",
           "legendurl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetLegendGraphic&styles=&layer=Kansenkaart_Gevolgbeperking&format=image%2Fpng",
@@ -8569,6 +8597,7 @@
         "type": "raster",
         "source": "kea-stijging-waterstanden-2050-hoog-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAA6UlEQVR4AXzOP0tCURjH8ed5zjlXmhqjIYgoioZKAukdtFZCU5C9gxAvbe3+GVyddHZQQXBQNzcHudc3oCiCIoLooPfe43n88wL8jr/P8iPmr/PVKnbp+z9Zr/7676UfP71UOOrnIt9+9y1Gei2vcbCIWlb+F9xphUjcwC5eBheq2WuQOim0ZLXf222ArCXDpoZshsg4x7g7oj1sjEYvE74HpGdjRERzMGbk2d6Ikw+3hPJKAN4hQh+NmQihXpD5TDvvHxQoPFV2Jy0TnZJKOI3Qn1MJ2W7Rsp2sfCqXyIq7bTjS4cMRhy0AAAD///r/654AAAAGSURBVAMAbUVZEQi2zXQAAAAASUVORK5CYII=",
           "getFeatureInfoUrl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetFeatureInfo&styles=&layers=Stijging_waterstanden_2050_Hoog&query_layers=Stijging_waterstanden_2050_Hoog",
           "getFeatureInfoFormat": "application/vnd.ogc.gml",
           "legendurl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetLegendGraphic&styles=&layer=Stijging_waterstanden_2050_Hoog&format=image%2Fpng",
@@ -8582,6 +8611,7 @@
         "type": "raster",
         "source": "kea-overstromingsdiepte-grote-kans-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAA+ElEQVR4AXSMTUsCURiF3/ve62BTRgRh0BSNiQlN22jZolV/omXroo9FCRcKsU2/oXUR+AMCaVm7okIRvX6juBC/dbzjVRcuXHjg4ZzDgYPAFfJYjB3cx02D/60GwiJohFL7fp488t38bqEv87nz8rHm/goFhRs02Wvap2ogj2Wjf55+tHKYfj5M/sNex3v5vei46AIMoU4pOXMYi8JYOAb8et7UljwR2ZUnoNOaQhTIiD7ZcJuLFZ1oZbXsuu4x+5UyT9Rx8AmGpGw8JDYwA+3Oz9V6u3Cx2a1yqyVuvZVS2HzPRgJvhbvdIgK37MnVLERNO07DPB8BAAD//+KJ6IMAAAAGSURBVAMAYXlXEfGSQ7YAAAAASUVORK5CYII=",
           "getFeatureInfoUrl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetFeatureInfo&styles=&layers=Overstromingsdiepte_grote_kans&query_layers=Overstromingsdiepte_grote_kans",
           "getFeatureInfoFormat": "application/vnd.ogc.gml",
           "legendurl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetLegendGraphic&styles=&layer=Overstromingsdiepte_grote_kans&format=image%2Fpng",
@@ -8595,6 +8625,7 @@
         "type": "raster",
         "source": "kea-overstromingsdiepte-middelgrote-kans-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAABFElEQVR4AQAIAff+AgAAAAAAVdQGM4ncQS6D4CFisesaAIC/BAAAAAAAAAAAAgAAAABgSgsCGhAKye/k7hPS0u5lNA4iHiCA3wiA//8EAgAA/wHn+gFD0s3nayk1Fy4A/v5n/QIBHBMPBFzVqwACAmCv8A/m6fkhBhcPFhIKAGMbHgy8Dgb/QwL++bn29uRgAujt9loZEQPWOS4KHzIkBQgA7PHz5dnwZ/Xn9o7WveQrAvz9++EPDAPW797wA5iK1hrPyOxY+tnoEfT0/Df68fnYAuLt/vIbGQEB1uj/d/wWEID88fsxARMNYf/q81z9Ew6sAiobCfnF1wBC/gUDWRscC9gTNBcVCxgKEyY8GwpxYx34AAAA//+izmBqAAAABklEQVQDADsBb6HTPprvAAAAAElFTkSuQmCC",
           "getFeatureInfoUrl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetFeatureInfo&styles=&layers=Overstromingsdiepte_middelgrote_kans&query_layers=Overstromingsdiepte_middelgrote_kans",
           "getFeatureInfoFormat": "application/vnd.ogc.gml",
           "legendurl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetLegendGraphic&styles=&layer=Overstromingsdiepte_middelgrote_kans&format=image%2Fpng",
@@ -8608,6 +8639,7 @@
         "type": "raster",
         "source": "kea-overstromingsdiepte-kleine-kans-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAABFElEQVR4AQAIAff+AgAAAAAgQL8INIbbcDWM3YcphN2dHVnGUB5VwucdTb35AgAAAABKaisEEBQIPAr9/Cb+6PASCRoNIwAEAvkIKRiLAgAA/wHo9flO5dftQ+31/0EIAwBAAg4I2hAzHdEWIAmjAlWq6BTY1/Fp/P0BBPz7/goGFw7qEQ8FPQX+/ZUPCAZcAvXz/GMWGAjU/vb6APbU5gTs1+sZ59juZPLh72jUuuAcAunt++wQDAOZAO3zyv/4/vr66PED/d3rDPn3/UL86fJKAgQC/xQUEAnxAioZlgALBcL/+Pvx+/X46P3l7+sKMx2tAgYHA9vU6Pl5/fz/SRczGtYYOyFxDSYWpiZCH6dTRxuIAAAA///ubXFcAAAABklEQVQDAALre4yRGfOSAAAAAElFTkSuQmCC",
           "getFeatureInfoUrl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetFeatureInfo&styles=&layers=Overstromingsdiepte_kleine_kans&query_layers=Overstromingsdiepte_kleine_kans",
           "getFeatureInfoFormat": "application/vnd.ogc.gml",
           "legendurl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetLegendGraphic&styles=&layer=Overstromingsdiepte_kleine_kans&format=image%2Fpng",
@@ -8621,6 +8653,7 @@
         "type": "raster",
         "source": "kea-overstromingsdiepte-bijzonder-kleine-kans-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAABFElEQVR4AQAIAff+AgAAAAAAIJ8IKm7NhDOJ3cklfdqlHEy9UR1Ku+cdTLz5AgAAAAAfUjYpESQURhAE/f4H9PUWCBgNJ/8GBPkEGA+MAgAAgAIPDwWi7N3vK+vy/ykD+/01BRoP2RA2Ht4nORu3AjuQX2X99fgG/v3///r6/QgHGQ7qDBEHOgH7/4sA/vtOAvjy+mkJCwXh++nzAvbU5gTr2OwY69jtY/bp82XXvOIYAvTi79v9+PwB//r98f/4/vr65fAF/N3sDPr0+UP65fBIAgYYD/n+BgTsARoQ1wEFAc79+vzw+e/z6vzk7uwKLxu2Av0BAuMACQYIAgwG7AsiE90OJxizCh8TxxEwGwsvORSVAAAA//+o6UTIAAAABklEQVQDAKHLfJ89ddSAAAAAAElFTkSuQmCC",
           "getFeatureInfoUrl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetFeatureInfo&styles=&layers=Overstromingsdiepte_bijzonder_kleine_kans&query_layers=Overstromingsdiepte_bijzonder_kleine_kans",
           "getFeatureInfoFormat": "application/vnd.ogc.gml",
           "legendurl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetLegendGraphic&styles=&layer=Overstromingsdiepte_bijzonder_kleine_kans&format=image%2Fpng",
@@ -8634,6 +8667,7 @@
         "type": "raster",
         "source": "kea-plaatsgebonden-overstromingskans-0cm-2050-hoog-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAABBElEQVR4ARzKPS8DYQDA8f896lRPUz0GbynxlhAJCaOERASDTeITmOyWLgaLxWyT+AoSC2liKoOXMGiJplptSa9oT+9y5zmn6W/+CRr8XcTPCTuvd5zLaw7TaZayaR7NFKVmOF1jVIkxpxX54B4cg+F+F9kKB80QM9lvzzETzTMvv1hukxSyt9zEL0mIZJL1IQPd/0b6NoHiGIVyD9N7FseGzaqIptiqdvIuB1AUDU/16NYsNuOTbMyq6MLReSrp1Gt1LMflr6tKeCpI70iIxe1xVsSgTUcwj2uGeFYyXKm/fLZckFOKVHyPhAhrZCYqRGIvyMAChVqYM7uPh3KE0JvK0T8AAAD//3Oh0BgAAAAGSURBVAMAnS1jor/VfQQAAAAASUVORK5CYII=",
           "getFeatureInfoUrl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetFeatureInfo&styles=&layers=Plaatsgebonden_Overstromingskans_0cm_2050_Hoog&query_layers=Plaatsgebonden_Overstromingskans_0cm_2050_Hoog",
           "getFeatureInfoFormat": "application/vnd.ogc.gml",
           "legendurl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetLegendGraphic&styles=&layer=Plaatsgebonden_Overstromingskans_0cm_2050_Hoog&format=image%2Fpng",
@@ -8647,6 +8681,7 @@
         "type": "raster",
         "source": "kea-plaatsgebonden-overstromingskans-20cm-2050-hoog-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAABAUlEQVR4ARzKPUsCcQDA4V//s8Tj8CWhtEDEIgyuKaQlGpKWGpqaa21qb7qlpaUt+gLRB5CGaAoCh8CwIDgTj3vhKBK75LpMPEt85kcwomkIv8JR65FKv8Z5XadsNHhp6ljjsLrLAjlWEi4tnghDj3y6zyATcjYO2Xe0mEEp5bIz7FCe+sWxLaonNW7E/QNbRY8UPlI3ijBVnG6G4qnFpeOzIZRX9p00b71lJpQckjTNXOybg2OVvbUoBRHI2O0kQTskeE7wJ3vEVZlsQWHzcJFtsRQQj0zCIKBZvKI6a9OR7rAkk89wyK1QkhglnWS+QS+yjvmV4Ppnnro7g/Qhc/EPAAD//7FO8KkAAAAGSURBVAMA6oddl4qk4skAAAAASUVORK5CYII=",
           "getFeatureInfoUrl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetFeatureInfo&styles=&layers=Plaatsgebonden_Overstromingskans_20cm_2050_Hoog&query_layers=Plaatsgebonden_Overstromingskans_20cm_2050_Hoog",
           "getFeatureInfoFormat": "application/vnd.ogc.gml",
           "legendurl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetLegendGraphic&styles=&layer=Plaatsgebonden_Overstromingskans_20cm_2050_Hoog&format=image%2Fpng",
@@ -8660,6 +8695,7 @@
         "type": "raster",
         "source": "kea-plaatsgebonden-overstromingskans-50cm-2050-hoog-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAABA0lEQVR4ARzKMS8DcQBA8dd/1eXKtdfQSJo2acSAGy4dhNyImJhMvgGTyWTparAY8QGMhoYRg1xCBEvlLqirJiRtaE9pHb1r07e+n6BXPo+oFdhw7jlo37F7ZbFg2hQvbZw+SM4x7qdIJSo8iyJB4JMOdfj3A3b6IOez1ZuLwzVWfuvk5BYvJYuz/XMK4uIWQ3dJhBoMlDIMWbO8fUXJnL5zFA7QxaDFminz6upII6PE4gGa/MPmtsbqjIQhWiof4TG8aof2YwSEgqpFSWcVltYnWBbTTaSQhO99Yk8eYmZvqIcfKEfKNP4CToQaxTEs1KknvuV5LDfOsadwXUnSrMbY6wIAAP//2eoOTgAAAAZJREFUAwBWmV5Xe/EM4gAAAABJRU5ErkJggg==",
           "getFeatureInfoUrl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetFeatureInfo&styles=&layers=Plaatsgebonden_Overstromingskans_50cm_2050_Hoog&query_layers=Plaatsgebonden_Overstromingskans_50cm_2050_Hoog",
           "getFeatureInfoFormat": "application/vnd.ogc.gml",
           "legendurl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetLegendGraphic&styles=&layer=Plaatsgebonden_Overstromingskans_50cm_2050_Hoog&format=image%2Fpng",
@@ -8673,6 +8709,7 @@
         "type": "raster",
         "source": "kea-plaatsgebonden-overstromingskans-200cm-2050-hoog-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAABBklEQVR4ASyOP0sCcQBA3/1UTKLzDsq4usKGyEiirLYK3JzcolqCgvoC7kEfoEVoiKCh0faGQijxGooGLY84hCgokBBD7Y/meYn05vfgCf7JpInkDALPedQrk+WsxbVhcdcVdg7xnBYoTLwiVyXmkWhJDqW2TaIrzPWgJQPEjSFidpWQopI7SLO1NMmlSJ7hXZ0iVNSRlX7MshdjepDvmovGSgqXuLEInj9QLvYS/5HY9zismbesH2ssROtsivAos7VOLRyanV+fr4/YmMyerRHZGGdbLOrc637eFTepYIPM8CdNd4UntUK0rZIQA35Kzi9vM3keW1+cfNTZldxcvIxwJIfJ/gEAAP//K+ifnwAAAAZJREFUAwDvkVYy4JlDlQAAAABJRU5ErkJggg==",
           "getFeatureInfoUrl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetFeatureInfo&styles=&layers=Plaatsgebonden_Overstromingskans_200cm_2050_Hoog&query_layers=Plaatsgebonden_Overstromingskans_200cm_2050_Hoog",
           "getFeatureInfoFormat": "application/vnd.ogc.gml",
           "legendurl": "https://tiles.edugis.nl/mapproxy/overstroming/wms?version=1.1.1&request=GetLegendGraphic&styles=&layer=Plaatsgebonden_Overstromingskans_200cm_2050_Hoog&format=image%2Fpng",
@@ -8686,6 +8723,7 @@
         "type": "raster",
         "source": "esriworldimagery-source",
         "metadata": {
+          "swatch": "#596138",
           "reference": true,
           "title": "Wereld (ESRI World Imagery)",
           "userlayer": true,
@@ -8710,6 +8748,7 @@
         "type": "raster",
         "source": "bingmapaerial-source",
         "metadata": {
+          "swatch": "#606649",
           "reference": true,
           "bing": true,
           "title": "Wereld (Bing)",
@@ -8723,6 +8762,7 @@
         "type": "raster",
         "source": "openstreetmap-source",
         "metadata": {
+          "swatch": "#dfdfd2",
           "legendurl": "https://mapserver.edugis.nl/legends/wereld/osm_logo.png",
           "title": "Standaard (OSM)",
           "reference": true,
@@ -8735,6 +8775,7 @@
         "type": "raster",
         "source": "openstreetmapgray-source",
         "metadata": {
+          "swatch": "#dcdcdc",
           "legendurl": "https://mapserver.edugis.nl/legends/wereld/osm_logo.png",
           "title": "Grijs (OSM)",
           "reference": true,
@@ -8747,6 +8788,7 @@
         "type": "style",
         "url": "styles/openmaptiles/osmbright.json",
         "metadata": {
+          "swatch": "#f8f4f0",
           "reference": true,
           "title": "Helder (OSM)",
           "styleid": "OsmBright",
@@ -8760,6 +8802,7 @@
         "type": "raster",
         "source": "bingmaproad-source",
         "metadata": {
+          "swatch": "#dbdbd4",
           "reference": true,
           "bing": true,
           "title": "Standaard (Bing)",
@@ -8773,6 +8816,7 @@
         "type": "raster",
         "source": "bingmaphybrid-source",
         "metadata": {
+          "swatch": "#6a6c58",
           "reference": true,
           "bing": true,
           "title": "Bing | Combinatie",

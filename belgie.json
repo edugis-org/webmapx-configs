@@ -1157,6 +1157,7 @@
         "type": "raster",
         "source": "12334-combined-source",
         "metadata": {
+          "swatch": "#ffffff",
           "getFeatureInfoUrl": "",
           "legendurl": "https://kaart.edugis.nl/data/belgie/inspire.png",
           "abstract": "Hoogtemodel gecombineerd met schaduwering via WMS.",
@@ -1169,6 +1170,7 @@
         "type": "raster",
         "source": "d96de0e6-a206-40e7-8389-3d464ce45d3b-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAkklEQVR4AYSPPQrCUBCEv4x2xkIweAQv4hUUBM8geANrS8FSvIy9h7ARxEIU0QgvzgtEYhqXhf35hh1W/AllG9KaJqn1Zaub6LP8igoaoSBWDJiwpcuYVoOjvKCTJrTJmTGiZ8GPjQym94SdwZHAkLUveagyfvGyKOPJHnGwSahgrGJufOHEgqsXb848XGOWVh8AAAD//wJywg4AAAAGSURBVAMAEQActpqyEHAAAAAASUVORK5CYII=",
           "wms": true,
           "title": "Aardbevingen (ROB)",
           "abstract": "The earthquake catalogue is a list of earthquakes from 1911 up to the present day with the following parameters: origin time (year, month, day, hour, minute, second), geographic coordinates of the hypocenter (latitude, longitude, focal depth), magnitude  maximum observed intensity, and the name of the locality.",
@@ -1212,6 +1214,7 @@
         "type": "raster",
         "source": "d7d0a9bc-9d29-46d7-9744-88248aaa2a89-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAABCElEQVR4AUyKT0rDQBxGx9/M5M80QokFUQshqMSKiIsKpdCN6M4jdCFYETxFwZU38ATFhQfpxoXS4EIJrtRYGlvbTpNMJmPpqh988OA9mH3XWunb4eVwenrVS28unlS7GUVn17OO01Jt1AR6302h42e428eFUWgomWBlUpm5NhUFpgNGKMdKSnj9yLdIyJmIyAitKatmjcX5PgY5DyTBih55yZSyldhY5wPD5e/cMfRdNoGkvrcqqmVTlgwyyGxNIcAw/x/biYO8osOwcSD7J3UZOF78pbkvaGljuiHgk1YmP9RLImn3CCVkyS8QjsntQ+D7jw3r7nn7txrqvMQsvmkWuasVeVn7BwAA//8aLkBmAAAABklEQVQDAA3Oacj+uZKVAAAAAElFTkSuQmCC",
           "wms": true,
           "title": "Seismische zones",
           "abstract": "The Eurocode-8 seismic zoning map for Belgium was established by the Royal Observatory of Belgium for a return period of 475 years (equivalent to 10% probability of exceedance in a timespan of 50 years)",
@@ -1226,6 +1229,7 @@
         "type": "raster",
         "source": "26f3b478-58a3-42f6-81df-83ce1c375af1-source",
         "metadata": {
+          "swatch": "#fcfbfc",
           "wms": true,
           "title": "Seismische meetstations",
           "abstract": "The Belgian seismic network of the Royal Observatory of Belgium (ROB), with about 45 permanent stations, is mainly dedicated to the monitoring and the scientific study of the seismic activity in Belgium.\r\nTo complement the seismic network, the Belgian accelerometric network was installed early in the 2000ies to furnish reliable data when strong ground motions saturate traditional seismometers.",
@@ -1240,6 +1244,7 @@
         "type": "raster",
         "source": "b85d65a4-88a4-4ced-a077-10f2d492389b-source",
         "metadata": {
+          "swatch": "#ffffff",
           "wms": true,
           "title": "GNSS Stations",
           "abstract": "The Royal Observatory of Belgium maintains several continuously observing GNSS (Global Navigation Satellite System) tracking stations in Belgium. The stations are also belonging to EUREF Permanent Network (EPN) used to maintain the ETRS89",
@@ -1254,6 +1259,7 @@
         "type": "raster",
         "source": "5467b49d-7953-44bd-8573-2ab980afc7e5-source",
         "metadata": {
+          "swatch": "#f8fdff",
           "wms": true,
           "title": "Waterwegen",
           "abstract": "Binnenvaartwegen",
@@ -1269,6 +1275,7 @@
         "type": "raster",
         "source": "9839b39b-60d8-4aa7-a0e2-e1d214f013b7-source",
         "metadata": {
+          "swatch": "#feffff",
           "wms": true,
           "title": "Waterwegen - vlakken",
           "abstract": "Waterwegen als vlakken laat de breedte zien van de waterwegen. Zoom verder in als je de vlakken niet ziet.",
@@ -1283,6 +1290,7 @@
         "type": "raster",
         "source": "4faa214f-2662-4eaf-812a-97a4d57c5aad-source",
         "metadata": {
+          "swatch": "#ffffff",
           "wms": true,
           "title": "Waterlichamen: meren, plassen, havens",
           "abstract": "Hier worden Waterlichamen getoond als vlakken. Zoom verder in als je de vlakken niet ziet.",
@@ -1297,6 +1305,7 @@
         "type": "raster",
         "source": "c132ac7b-547f-4ead-b5f5-8868d63e01d0-source",
         "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAd0lEQVR4AYSPOwqAMBBExR/+QbC1sLT1/q2n8A5aqVERfSOmsjDsY3Y2w4a4zs+xAZ9cCJ9SoGOagi3NbO/I1LgWdojgggTUewr0mAEK8EDbAtTAqcBKo8GCymuD3ZZp0HARQwXzy4E+zyhQYjaYQOtzVL8aUXMDAAD//+QLDbsAAAAGSURBVAMAYLsRnZkoQXUAAAAASUVORK5CYII=",
           "wms": true,
           "title": "Spoorwegen",
           "abstract": "Spoorwegen",
@@ -1436,6 +1445,7 @@
         "type": "raster",
         "source": "openstreetmap-source",
         "metadata": {
+          "swatch": "#dfdfd2",
           "legendurl": "https://mapserver.edugis.nl/legends/wereld/osm_logo.png",
           "title": "Standaard (OSM)",
           "reference": true,
@@ -1448,6 +1458,7 @@
         "type": "style",
         "url": "styles/openmaptiles/osmbright.json",
         "metadata": {
+          "swatch": "#f8f4f0",
           "reference": true,
           "title": "Helder (OSM)",
           "styleid": "OsmBright",
@@ -1461,6 +1472,7 @@
         "type": "raster",
         "source": "openstreetmapgray-source",
         "metadata": {
+          "swatch": "#dcdcdc",
           "legendurl": "https://mapserver.edugis.nl/legends/wereld/osm_logo.png",
           "title": "Grijs (OSM)",
           "reference": true,
@@ -1474,6 +1486,7 @@
         "type": "style",
         "url": "styles/openmaptiles/dark-matter.json",
         "metadata": {
+          "swatch": "rgb(12,12,12)",
           "reference": true,
           "title": "Donker (OSM)",
           "styleid": "DarkMatter",
@@ -1487,6 +1500,7 @@
         "type": "style",
         "url": "styles/openmaptiles/klokantech-basic.json",
         "metadata": {
+          "swatch": "hsl(47, 26%, 88%)",
           "reference": true,
           "title": "Eenvoudig (OSM)",
           "styleid": "klokantechbasic",
@@ -1500,6 +1514,7 @@
         "type": "style",
         "url": "styles/openmaptiles/positron.json",
         "metadata": {
+          "swatch": "rgb(242,243,240)",
           "reference": true,
           "title": "Eenvoudig grijs (OSM)",
           "styleid": "Positron",
@@ -1536,6 +1551,7 @@
         "type": "raster",
         "source": "esriworldimagery-source",
         "metadata": {
+          "swatch": "#596138",
           "reference": true,
           "title": "Wereld (ESRI World Imagery)",
           "label": "Wereld (ESRI World Imagery)"

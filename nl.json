@@ -14127,6 +14127,7 @@
           }
         ],
         "metadata": {
+          "swatch": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%23eaf0f5%22%2F%3E%3Cpath%20d%3D%22M0%2014%206%205.5%2010%2014Z%22%20fill%3D%22%23b6c2cd%22%2F%3E%3Cpath%20d%3D%22M6%205.5%208%209.5%204%209.5Z%22%20fill%3D%22%23fbfdff%22%2F%3E%3Cpath%20d%3D%22M7%2014%2011.5%207%2016%2014Z%22%20fill%3D%22%238b98a5%22%2F%3E%3Cpath%20d%3D%22M11.5%207%2013.2%209.7%209.8%209.7Z%22%20fill%3D%22%23fbfdff%22%2F%3E%3C%2Fsvg%3E",
           "title": "AHN schaduwering",
           "terrain": false,
           "label": "AHN schaduwering"

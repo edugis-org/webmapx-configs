@@ -115,6 +115,7 @@
         "type": "raster",
         "source": "esriworldimagery-source",
         "metadata": {
+          "swatch": "#596138",
           "reference": true,
           "title": "Wereld (ESRI World Imagery)",
           "userlayer": true,
@@ -139,6 +140,7 @@
         "type": "raster",
         "source": "bingmapaerial-source",
         "metadata": {
+          "swatch": "#606649",
           "reference": true,
           "bing": true,
           "title": "Wereld (Bing)",
@@ -152,6 +154,7 @@
         "type": "raster",
         "source": "openstreetmap-source",
         "metadata": {
+          "swatch": "#dfdfd2",
           "legendurl": "https://mapserver.edugis.nl/legends/wereld/osm_logo.png",
           "title": "Standaard (OSM)",
           "reference": true,
@@ -164,6 +167,7 @@
         "type": "raster",
         "source": "openstreetmapgray-source",
         "metadata": {
+          "swatch": "#dcdcdc",
           "legendurl": "https://mapserver.edugis.nl/legends/wereld/osm_logo.png",
           "title": "Grijs (OSM)",
           "reference": true,
@@ -176,6 +180,7 @@
         "type": "style",
         "url": "styles/openmaptiles/osmbright.json",
         "metadata": {
+          "swatch": "#f8f4f0",
           "reference": true,
           "title": "Helder (OSM)",
           "styleid": "OsmBright",
@@ -189,6 +194,7 @@
         "type": "raster",
         "source": "bingmaproad-source",
         "metadata": {
+          "swatch": "#dbdbd4",
           "reference": true,
           "bing": true,
           "title": "Standaard (Bing)",
@@ -202,6 +208,7 @@
         "type": "raster",
         "source": "bingmaphybrid-source",
         "metadata": {
+          "swatch": "#6a6c58",
           "reference": true,
           "bing": true,
           "title": "Bing | Combinatie",
@@ -393,79 +400,118 @@
         "id": "water-en-waterwegen",
         "title": "Water en waterwegen",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightwater.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightwater.json",
+        "metadata": {
+          "swatch": "#a0c8f0"
+        }
       },
       {
         "id": "waternamen",
         "title": "Waternamen",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightwatername.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightwatername.json",
+        "metadata": {
+          "swatch": "#74aee9"
+        }
       },
       {
         "id": "administratieve-grenzen",
         "title": "Administratieve grenzen",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightadminborders.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightadminborders.json",
+        "metadata": {
+          "swatch": "#9e9cab"
+        }
       },
       {
         "id": "landnamen",
         "title": "Landnamen",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightcountrynames.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightcountrynames.json",
+        "metadata": {
+          "swatch": "#334"
+        }
       },
       {
         "id": "landnamen-nl",
         "title": "Landnamen (nl)",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightcountrynames_nl.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightcountrynames_nl.json",
+        "metadata": {
+          "swatch": "#334"
+        }
       },
       {
         "id": "snelwegen",
         "title": "Snelwegen",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightroads.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightroads.json",
+        "metadata": {
+          "swatch": "#ffdaa6"
+        }
       },
       {
         "id": "snelwegnamen",
         "title": "Snelwegnamen",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/brightmotorwayname.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/brightmotorwayname.json",
+        "metadata": {
+          "swatch": "rgba(0, 0, 0, 1)"
+        }
       },
       {
         "id": "wegen",
         "title": "Wegen",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightallroads.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightallroads.json",
+        "metadata": {
+          "swatch": "hsla(0, 0%, 89%, 0.56)"
+        }
       },
       {
         "id": "wegnamen",
         "title": "Wegnamen",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightallroadnames.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightallroadnames.json",
+        "metadata": {
+          "swatch": "hsl(30, 23%, 62%)"
+        }
       },
       {
         "id": "spoorwegen",
         "title": "Spoorwegen",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightrail.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightrail.json",
+        "metadata": {
+          "swatch": "#bbb"
+        }
       },
       {
         "id": "plaatsen",
         "title": "Plaatsen",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightpoi.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightpoi.json",
+        "metadata": {
+          "swatch": "black"
+        }
       },
       {
         "id": "plaatsnamen",
         "title": "Plaatsnamen",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightpoiname.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightpoiname.json",
+        "metadata": {
+          "swatch": "#666"
+        }
       },
       {
         "id": "gebouwen",
         "title": "Gebouwen",
         "type": "style",
-        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightbuildings.json"
+        "url": "https://kaart.edugis.nl/preview/maps/layers/osmbrightbuildings.json",
+        "metadata": {
+          "swatch": "#f2eae2"
+        }
       }
     ]
   },
