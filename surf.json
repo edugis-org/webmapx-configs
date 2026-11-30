@@ -704,6 +704,12 @@
       "basemap": "esriworldimagery"
     }
   },
+  "ui": {
+    "style": "island",
+    "theme": "light",
+    "palette": "forest",
+    "font": "poppins"
+  },
   "tools": {
     "mainToolbar": {
       "type": "toolbar",
