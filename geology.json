@@ -982,7 +982,7 @@
   "ui": {
     "style": "island",
     "theme": "light",
-    "palette": "forest",
+    "palette": "violet",
     "font": "poppins"
   },
   "tools": {
@@ -1142,6 +1142,12 @@
           ]
         },
         {
+          "type": "deeptime",
+          "id": "deeptime",
+          "enabled": true,
+          "title": "Platentektoniek"
+        },
+        {
           "id": "measure",
           "type": "measure",
           "enabled": true,
@@ -1154,28 +1160,22 @@
           "title": "Feature info"
         },
         {
-          "id": "3d",
-          "type": "3d",
-          "enabled": true,
-          "title": "3D"
-        },
-        {
           "id": "view-mode",
           "type": "view-mode",
           "enabled": true,
           "title": "View mode"
         },
         {
+          "id": "3d",
+          "type": "3d",
+          "enabled": true,
+          "title": "3D"
+        },
+        {
           "id": "draw",
           "type": "draw",
           "enabled": true,
           "title": "Draw"
-        },
-        {
-          "id": "import-layer",
-          "type": "import-layer",
-          "enabled": true,
-          "title": "Import layer"
         }
       ]
     },
@@ -1230,8 +1230,16 @@
           "type": "layerOverview",
           "enabled": true,
           "title": "Legend"
+        },
+        {
+          "type": "layerLegend3d",
+          "id": "layerLegend3d",
+          "enabled": true
         }
       ]
     }
+  },
+  "_devTools": {
+    "configedit": false
   }
 }
