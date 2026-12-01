@@ -3674,6 +3674,10 @@
       "enabled": true,
       "position": "middle-center"
     },
+    "megaCompare": {
+      "type": "megaCompare",
+      "enabled": true
+    },
     "legendToolbar": {
       "type": "toolbar",
       "enabled": true,
