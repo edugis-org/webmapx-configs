@@ -8,16 +8,18 @@
   "map": {
     "label": "Historisch",
     "center": [
-      5.375,
-      52.168
+      5.44658,
+      52.41785
     ],
-    "zoom": 6.5,
+    "zoom": 7.82,
     "type": "maplibre",
     "style": {
       "version": 8,
       "sources": {},
       "layers": []
-    }
+    },
+    "bearing": 0,
+    "pitch": 0
   },
   "layerData": {
     "sources": [
@@ -3076,6 +3078,10 @@
       {
         "ref": "esriworldimagery",
         "visible": true
+      },
+      {
+        "ref": "topotijdreis1815",
+        "visible": true
       }
     ],
     "activeExclusiveLayers": {
@@ -3615,28 +3621,16 @@
           "title": "Measure"
         },
         {
-          "id": "info",
-          "type": "info",
-          "enabled": true,
-          "title": "Feature info"
-        },
-        {
-          "id": "3d",
-          "type": "3d",
-          "enabled": true,
-          "title": "3D"
-        },
-        {
           "id": "draw",
           "type": "draw",
           "enabled": true,
           "title": "Draw"
         },
         {
-          "id": "import-layer",
-          "type": "import-layer",
+          "id": "print",
+          "type": "print",
           "enabled": true,
-          "title": "Import layer"
+          "title": "Print"
         }
       ]
     },
@@ -3698,5 +3692,8 @@
         }
       ]
     }
+  },
+  "_devTools": {
+    "configedit": false
   }
 }
