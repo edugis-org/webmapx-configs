@@ -15,6 +15,7 @@
     { "file": "demo-ol-chorepleth.json", "title": "Choropleth (OpenLayers)", "description": "", "thumbnail": "thumbnails/demo-ol-chorepleth.webp", "thumbnailOf": "b7e1c5387bdc" },
     { "file": "caribbean.json", "title": "Caribisch gebied", "description": "Regions, countries, tectonics and economy of the Caribbean", "thumbnail": "thumbnails/caribbean.webp", "thumbnailOf": "e3235f19a3fa" },
     { "file": "surf.json", "title": "Surfen", "description": "Surf spots, coast types, bathymetry and weather", "thumbnail": "thumbnails/surf.webp", "thumbnailOf": "068bd6351a4b" },
-    { "file": "geology.json", "title": "Geologie", "description": "Earthquakes, plates, faults, volcanoes and the age of the ocean floor", "thumbnail": "thumbnails/geology.webp", "thumbnailOf": "d4102bb5bcfb" }
+    { "file": "geology.json", "title": "Geologie", "description": "Earthquakes, plates, faults, volcanoes and the age of the ocean floor", "thumbnail": "thumbnails/geology.webp", "thumbnailOf": "d4102bb5bcfb" },
+    { "file": "tektoniek.json", "title": "Platentektoniek", "description": "Plate tectonics through deep time, on a satellite map", "thumbnail": "thumbnails/tektoniek.webp", "thumbnailOf": "3051882a6b49" }
   ]
 }
