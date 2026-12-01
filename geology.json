@@ -1163,7 +1163,7 @@
           "id": "projection",
           "type": "projection",
           "enabled": true,
-          "title": "View mode"
+          "title": "Projection"
         },
         {
           "id": "3d",
