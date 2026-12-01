@@ -1,13 +1,13 @@
 {
   "version": 0,
   "project": {
-    "id": "demo-project",
-    "title": "WebMapX Demo Project",
-    "description": "Demo configuration using layerData/state structure",
+    "id": "sealevel",
+    "title": "Zeespiegel",
+    "description": "See which land floods when the sea rises or falls, from the last ice age (-134 m) to 70 m above today",
     "language": "en"
   },
   "map": {
-    "label": "Demo Map",
+    "label": "Zeespiegel",
     "center": [
       0,
       0
