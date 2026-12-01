@@ -18,6 +18,7 @@
     { "file": "geology.json", "title": "Geologie", "description": "Earthquakes, plates, faults, volcanoes and the age of the ocean floor", "thumbnail": "thumbnails/geology.webp", "thumbnailOf": "d12da568de39" },
     { "file": "tektoniek.json", "title": "Platentektoniek", "description": "Plate tectonics through deep time, on a satellite map", "thumbnail": "thumbnails/tektoniek.webp", "thumbnailOf": "3051882a6b49" },
     { "file": "isochroon.json", "title": "Isochronen", "description": "How far can you travel in 5, 10, 15 or 20 minutes? Check whether the ambulance posts reach everyone within the legal 15 minutes", "thumbnail": "thumbnails/isochroon.webp", "thumbnailOf": "72eb2c7f79b5" },
-    { "file": "sealevel.json", "title": "Zeespiegel", "description": "See which land floods when the sea rises or falls, from the last ice age (-134 m) to 70 m above today", "thumbnail": "thumbnails/sealevel.webp", "thumbnailOf": "e996bf552882" }
+    { "file": "sealevel.json", "title": "Zeespiegel", "description": "See which land floods when the sea rises or falls, from the last ice age (-134 m) to 70 m above today", "thumbnail": "thumbnails/sealevel.webp", "thumbnailOf": "e996bf552882" },
+    { "file": "truearea.json", "title": "Ware grootte", "description": "How big is a country really? Drag countries across the map and watch Mercator inflate them towards the poles", "thumbnail": "thumbnails/truearea.webp", "thumbnailOf": "3060a0c572e5" }
   ]
 }
