@@ -3,7 +3,7 @@
   "project": {
     "id": "isochroon",
     "title": "Isochronen",
-    "description": "How far can you travel in 10, 20 or 30 minutes? Check whether the ambulance posts reach everyone within the legal 15 minutes"
+    "description": "How far can you travel in 5, 10, 15 or 20 minutes? Check whether the ambulance posts reach everyone within the legal 15 minutes"
   },
   "map": {
     "label": "Isochronen",
