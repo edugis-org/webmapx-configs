@@ -16,6 +16,7 @@
     { "file": "caribbean.json", "title": "Caribisch gebied", "description": "Regions, countries, tectonics and economy of the Caribbean", "thumbnail": "thumbnails/caribbean.webp", "thumbnailOf": "3ce8ee500c5c" },
     { "file": "surf.json", "title": "Surfen", "description": "Surf spots, coast types, bathymetry and weather", "thumbnail": "thumbnails/surf.webp", "thumbnailOf": "7e0159621543" },
     { "file": "geology.json", "title": "Geologie", "description": "Earthquakes, plates, faults, volcanoes and the age of the ocean floor", "thumbnail": "thumbnails/geology.webp", "thumbnailOf": "d12da568de39" },
-    { "file": "tektoniek.json", "title": "Platentektoniek", "description": "Plate tectonics through deep time, on a satellite map", "thumbnail": "thumbnails/tektoniek.webp", "thumbnailOf": "3051882a6b49" }
+    { "file": "tektoniek.json", "title": "Platentektoniek", "description": "Plate tectonics through deep time, on a satellite map", "thumbnail": "thumbnails/tektoniek.webp", "thumbnailOf": "3051882a6b49" },
+    { "file": "isochroon.json", "title": "Isochronen", "description": "How far can you travel in 10, 20 or 30 minutes? Check whether the ambulance posts reach everyone within the legal 15 minutes", "thumbnail": "thumbnails/isochroon.webp", "thumbnailOf": "5019422b472f" }
   ]
 }
