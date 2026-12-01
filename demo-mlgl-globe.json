@@ -555,8 +555,8 @@
           "title": "Feature info"
         },
         {
-          "id": "view-mode",
-          "type": "view-mode",
+          "id": "projection",
+          "type": "projection",
           "enabled": true,
           "title": "Projection"
         },
