@@ -1,0 +1,824 @@
+{
+  "version": 0,
+  "project": {
+    "id": "hoogwaterbeschermingcon",
+    "title": "Hoogwaterbescherming",
+    "description": "Converted from an EduGIS map configuration."
+  },
+  "map": {
+    "label": "Hoogwaterbescherming",
+    "center": [
+      5.375,
+      52.168
+    ],
+    "zoom": 6.5,
+    "type": "maplibre",
+    "style": {
+      "version": 8,
+      "sources": {},
+      "layers": [],
+      "glyphs": "https://tiles.edugis.nl/glyphs/{fontstack}/{range}.pbf",
+      "sprite": "https://openmaptiles.github.io/osm-bright-gl-style/sprite"
+    }
+  },
+  "layerData": {
+    "sources": [
+      {
+        "id": "brt-achtergrondkaart-water-tms-id-source",
+        "type": "raster",
+        "service": "xyz",
+        "url": [
+          "https://service.pdok.nl/brt/achtergrondkaart/wmts/v2_0/water/EPSG:3857/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 256,
+        "attribution": "© CC-BY Kadaster"
+      },
+      {
+        "id": "esriworldimagery-source",
+        "type": "raster",
+        "service": "xyz",
+        "url": [
+          "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
+        ],
+        "tileSize": 256,
+        "maxzoom": 22,
+        "attribution": "ESRI World Imagery"
+      },
+      {
+        "id": "openstreetmap-source",
+        "type": "raster",
+        "service": "xyz",
+        "url": [
+          "https://tiles.edugis.nl/mapproxy/osm/tiles/osm_EPSG900913/{z}/{x}/{y}.png?origin=nw"
+        ],
+        "tileSize": 256,
+        "maxzoom": 19,
+        "attribution": "&copy; <a href=\"https://www.openstreetmap.org/about\" target=\"copyright\">OpenStreetMap contributors</a>"
+      },
+      {
+        "id": "openstreetmapgray-source",
+        "type": "raster",
+        "service": "xyz",
+        "url": [
+          "https://tiles.edugis.nl/mapproxy/osm/tiles/osmgrayscale_EPSG900913/{z}/{x}/{y}.png?origin=nw"
+        ],
+        "tileSize": 256,
+        "maxzoom": 19,
+        "attribution": "&copy; <a href=\"https://www.openstreetmap.org/about\" target=\"copyright\">OpenStreetMap contributors</a>"
+      }
+    ],
+    "layers": [
+      {
+        "id": "cd35f895-2af4-4634-b996-aa6d820b0a89",
+        "title": "Dijkringgebieden (2010)",
+        "type": "style",
+        "sources": {
+          "source": {
+            "type": "geojson",
+            "data": "https://kaart.edugis.nl/data/nederland/hoogwaterbescherming/Dijkringgebieden_2010_vlak.geo.json",
+            "attribution": "EduGIS"
+          }
+        },
+        "layers": [
+          {
+            "id": "cd35f895-2af4-4634-b996-aa6d820b0a89-layer",
+            "type": "fill",
+            "source": "source",
+            "paint": {
+              "fill-color": [
+                "match",
+                [
+                  "get",
+                  "Overstromingskans"
+                ],
+                "Eens per 10.000 jaar",
+                "rgba(213,62,79,1)",
+                "Eens per 4.000 jaar",
+                "rgba(255, 193, 7, 1)",
+                "Eens per 2.000 jaar",
+                "rgba(35,139,69,1)",
+                "Eens per 1.250 jaar",
+                "rgba(15, 153, 224, 1)",
+                "Eens per 500 jaar",
+                "rgba(71, 0, 198, 1)",
+                "Eens per 250 jaar",
+                "rgba(146, 102, 224, 1)",
+                "nvt",
+                "rgba(110, 110, 110, 1)",
+                "#000000"
+              ],
+              "fill-opacity": 0.6,
+              "fill-outline-color": "#444"
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Dijkringgebieden (2010)",
+          "attributes": {
+            "translations": [
+              {
+                "name": "name",
+                "translation": "naam"
+              }
+            ]
+          },
+          "properties": [
+            {
+              "name": "id",
+              "type": "number"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            }
+          ],
+          "visible": true,
+          "userlayer": true,
+          "cansave": true,
+          "label": "Dijkringgebieden (2010)"
+        }
+      },
+      {
+        "id": "40b82790-3ef6-40cc-a0ec-1",
+        "title": "Dijken en dijkringen (2010)",
+        "type": "style",
+        "sources": {
+          "source": {
+            "type": "geojson",
+            "data": "https://kaart.edugis.nl/data/nederland/hoogwaterbescherming/Dijkringgebieden_2010_lijn.geo.json",
+            "attribution": "EduGIS"
+          }
+        },
+        "layers": [
+          {
+            "id": "40b82790-3ef6-40cc-a0ec-1-layer",
+            "type": "line",
+            "source": "source",
+            "paint": {
+              "line-color": [
+                "match",
+                [
+                  "get",
+                  "Overstromingskans"
+                ],
+                "Eens per 10.000 jaar",
+                "rgba(213,62,79,1)",
+                "Eens per 4.000 jaar",
+                "rgba(255, 193, 7, 1)",
+                "Eens per 2.000 jaar",
+                "rgba(35,139,69,1)",
+                "Eens per 1.250 jaar",
+                "rgba(15, 153, 224, 1)",
+                "Eens per 500 jaar",
+                "rgba(71, 0, 198, 1)",
+                "Eens per 250 jaar",
+                "rgba(146, 102, 224, 1)",
+                "nvt",
+                "rgba(110, 110, 110, 1)",
+                "#000000"
+              ],
+              "line-width": [
+                "interpolate",
+                [
+                  "linear"
+                ],
+                [
+                  "zoom"
+                ],
+                10,
+                2,
+                14,
+                6
+              ]
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Dijken en dijkringen (2010)",
+          "attributes": {
+            "translations": [
+              {
+                "name": "name",
+                "translation": "naam"
+              }
+            ]
+          },
+          "properties": [
+            {
+              "name": "id",
+              "type": "number"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            }
+          ],
+          "visible": true,
+          "userlayer": true,
+          "cansave": true,
+          "label": "Dijken en dijkringen (2010)"
+        }
+      },
+      {
+        "id": "40b82790-3ef6-40cc-a0ec-3",
+        "title": "Dijken en duinen (2024)",
+        "type": "style",
+        "sources": {
+          "source": {
+            "type": "geojson",
+            "data": "https://kaart.edugis.nl/data/nederland/hoogwaterbescherming/Primaire_Waterkeringen_Overstromingskans.geo.json",
+            "attribution": "EduGIS"
+          }
+        },
+        "layers": [
+          {
+            "id": "40b82790-3ef6-40cc-a0ec-3-layer",
+            "type": "line",
+            "source": "source",
+            "paint": {
+              "line-color": [
+                "match",
+                [
+                  "get",
+                  "Overstromingskans"
+                ],
+                "Eens per 1.000.000 jaar",
+                "rgba( 13, 8, 135, 1.00 )",
+                "Eens per 100.000 jaar",
+                "rgba( 81, 2, 163, 1.00 )",
+                "Eens per 30.000 jaar",
+                "rgba( 156, 23, 158, 1.00 )",
+                "Eens per 10.000 jaar",
+                "rgba( 201, 68, 122, 1.00 )",
+                "Eens per 3.000 jaar",
+                "rgba( 233, 114, 87, 1.00 )",
+                "Eens per 1.000 jaar",
+                "rgba( 254, 183, 45, 1.00 )",
+                "Eens per 300 jaar",
+                "rgba( 240, 249, 33, 1.00 )",
+                "Eens per 10 keer aanspraak",
+                "rgba(128, 128, 128, 1.0)",
+                "rgba(128, 128, 128, 1.0)"
+              ],
+              "line-width": [
+                "interpolate",
+                [
+                  "linear"
+                ],
+                [
+                  "zoom"
+                ],
+                10,
+                2,
+                14,
+                6
+              ]
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Dijken en duinen",
+          "attributes": {
+            "translations": [
+              {
+                "name": "name",
+                "translation": "naam"
+              }
+            ]
+          },
+          "properties": [
+            {
+              "name": "id",
+              "type": "number"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            }
+          ],
+          "visible": true,
+          "userlayer": true,
+          "cansave": true,
+          "label": "Dijken en duinen (2024)"
+        }
+      },
+      {
+        "id": "40b82790-3ef6-40cc-a0ec-4",
+        "title": "Veiligheidsoordeel dijktrajecten",
+        "type": "style",
+        "sources": {
+          "source": {
+            "type": "geojson",
+            "data": "https://kaart.edugis.nl/data/nederland/hoogwaterbescherming/Veiligheidsoordeel_per_dijktraject.geo.json",
+            "attribution": "EduGIS"
+          }
+        },
+        "layers": [
+          {
+            "id": "40b82790-3ef6-40cc-a0ec-4-layer",
+            "type": "line",
+            "source": "source",
+            "paint": {
+              "line-color": [
+                "match",
+                [
+                  "get",
+                  "Veiligheidsoordeel"
+                ],
+                "A+ Voldoet ruim aan norm",
+                "rgba(35,139,69,1)",
+                "A Voldoet aan norm",
+                "#53FF00",
+                "B Voldoet aan ondergrens",
+                "#C9FF00",
+                "C Voldoet niet aan ondergrens",
+                "rgba(255, 193, 7, 1)",
+                "D Voldoet ruim niet aan ondergrens",
+                "rgba(213,62,79,1)",
+                "rgba(128, 128, 128, 1.0)"
+              ],
+              "line-width": [
+                "interpolate",
+                [
+                  "linear"
+                ],
+                [
+                  "zoom"
+                ],
+                6,
+                2,
+                14,
+                8
+              ]
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Veiligheidsoordeel dijktraject 2022",
+          "attributes": {
+            "translations": [
+              {
+                "name": "name",
+                "translation": "naam"
+              }
+            ]
+          },
+          "properties": [
+            {
+              "name": "id",
+              "type": "number"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            }
+          ],
+          "visible": true,
+          "userlayer": true,
+          "cansave": true,
+          "label": "Veiligheidsoordeel dijktrajecten"
+        }
+      },
+      {
+        "id": "40b82790-3ef6-40cc-a0ec-18768768",
+        "title": "Versterking kunstwerken '24-'29",
+        "type": "style",
+        "sources": {
+          "source": {
+            "type": "geojson",
+            "data": "https://kaart.edugis.nl/data/nederland/hoogwaterbescherming/Kunstwerken_HWBP_2024-2029.geo.json",
+            "attribution": "EduGIS"
+          }
+        },
+        "layers": [
+          {
+            "id": "40b82790-3ef6-40cc-a0ec-18768768-layer",
+            "type": "circle",
+            "source": "source",
+            "paint": {
+              "circle-color": "rgba(195.688,104.772,36.949,1)",
+              "circle-radius": 5.9,
+              "circle-stroke-width": 1,
+              "circle-stroke-color": "rgba(0,0,0,1)"
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Versterkingsprojecten",
+          "attributes": {
+            "translations": [
+              {
+                "name": "name",
+                "translation": "naam"
+              }
+            ]
+          },
+          "properties": [
+            {
+              "name": "id",
+              "type": "number"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            }
+          ],
+          "visible": true,
+          "userlayer": true,
+          "cansave": true,
+          "label": "Versterking kunstwerken '24-'29"
+        }
+      },
+      {
+        "id": "40b82790-3ef6-40cc-a0ec-5",
+        "title": "Versterking dijkvakken '24-'29",
+        "type": "style",
+        "sources": {
+          "source": {
+            "type": "geojson",
+            "data": "https://kaart.edugis.nl/data/nederland/hoogwaterbescherming/Dijkvakken_HWBP_2024-2029.geo.json",
+            "attribution": "EduGIS"
+          }
+        },
+        "layers": [
+          {
+            "id": "40b82790-3ef6-40cc-a0ec-5-layer",
+            "type": "line",
+            "source": "source",
+            "paint": {
+              "line-color": "rgba(197.706,47.475,47.475,1)",
+              "line-width": 4.7
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Verstreking dijkvakken 24-29",
+          "attributes": {
+            "translations": [
+              {
+                "name": "name",
+                "translation": "naam"
+              }
+            ]
+          },
+          "properties": [
+            {
+              "name": "id",
+              "type": "number"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            }
+          ],
+          "visible": true,
+          "userlayer": true,
+          "cansave": true,
+          "label": "Versterking dijkvakken '24-'29"
+        }
+      },
+      {
+        "id": "cd35f895-2af4-4634-b996-aa6d820b0a7d",
+        "title": "Dijktrajectlabels",
+        "type": "style",
+        "sources": {
+          "source": {
+            "type": "geojson",
+            "data": "https://kaart.edugis.nl/data/nederland/hoogwaterbescherming/Dijktrajectlabels.geo.json",
+            "attribution": "EduGIS"
+          }
+        },
+        "layers": [
+          {
+            "id": "cd35f895-2af4-4634-b996-aa6d820b0a7d-layer",
+            "type": "symbol",
+            "source": "source",
+            "paint": {
+              "text-color": "rgba(78, 214, 124, 1)",
+              "text-halo-color": "black",
+              "text-halo-width": 0.7,
+              "text-halo-blur": 0
+            },
+            "layout": {
+              "text-field": "{TRAJECT_ID}",
+              "text-size": 18,
+              "text-letter-spacing": 0.1
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Dijktrajectlabels",
+          "attributes": {
+            "translations": [
+              {
+                "name": "name",
+                "translation": "naam"
+              }
+            ]
+          },
+          "properties": [
+            {
+              "name": "id",
+              "type": "number"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            }
+          ],
+          "visible": true,
+          "userlayer": true,
+          "cansave": true,
+          "label": "Dijktrajectlabels"
+        }
+      },
+      {
+        "id": "brt-achtergrondkaart-water-tms-id",
+        "title": "Topografisch | Water",
+        "type": "raster",
+        "source": "brt-achtergrondkaart-water-tms-id-source",
+        "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAmElEQVR4AWSLIQ7CQBBF/2yhgQQUQXABAigOUMUhOAIKj23q0CjugYQqjkACnmKQYJuZzm7TNNv9mT+T/P/GoKMsL7bZ7bNv4gBg5g2DT+n1fU5FTACAKHHfhF0vL2YecLy/xlqu1G5KwsUDDsniT8DPtXYJ1h5QZ/Kw1zqOgAAA6AnVKDaYTwYtICKkOUDyhWo5HaIfESoAAAD///vWOh4AAAAGSURBVAMAyE4jv5ro1DEAAAAASUVORK5CYII=",
+          "label": "Topografisch | Water"
+        }
+      },
+      {
+        "id": "esriworldimagery",
+        "title": "Satelliet",
+        "type": "raster",
+        "source": "esriworldimagery-source",
+        "metadata": {
+          "swatch": "#596138",
+          "reference": true,
+          "label": "Satelliet"
+        }
+      },
+      {
+        "id": "openstreetmap",
+        "title": "Openstreetmap",
+        "type": "raster",
+        "source": "openstreetmap-source",
+        "metadata": {
+          "swatch": "#dfdfd2",
+          "legendurl": "https://mapserver.edugis.nl/legends/wereld/osm_logo.png",
+          "label": "Openstreetmap"
+        }
+      },
+      {
+        "id": "osmbright",
+        "title": "OSM Helder",
+        "type": "style",
+        "url": "styles/openmaptiles/osmbright.json",
+        "metadata": {
+          "swatch": "#f8f4f0",
+          "reference": true,
+          "label": "OSM Helder"
+        }
+      },
+      {
+        "id": "openstreetmapgray",
+        "title": "OSM Grijs",
+        "type": "raster",
+        "source": "openstreetmapgray-source",
+        "metadata": {
+          "swatch": "#dcdcdc",
+          "legendurl": "https://mapserver.edugis.nl/legends/wereld/osm_logo.png",
+          "label": "OSM Grijs"
+        }
+      },
+      {
+        "id": "darkmatter",
+        "title": "OSM Donker",
+        "type": "style",
+        "url": "styles/openmaptiles/dark-matter.json",
+        "metadata": {
+          "swatch": "rgb(12,12,12)",
+          "reference": true,
+          "label": "OSM Donker"
+        }
+      }
+    ]
+  },
+  "state": {
+    "activeBackground": "brt-achtergrondkaart-water-tms-id",
+    "activeLayers": [
+      {
+        "ref": "brt-achtergrondkaart-water-tms-id",
+        "visible": true
+      },
+      {
+        "ref": "40b82790-3ef6-40cc-a0ec-3",
+        "visible": true
+      }
+    ],
+    "activeExclusiveLayers": {
+      "basemap": "brt-achtergrondkaart-water-tms-id"
+    }
+  },
+  "tools": {
+    "mainToolbar": {
+      "type": "toolbar",
+      "enabled": true,
+      "position": "top-left",
+      "orientation": "vertical",
+      "panel": {
+        "enabled": true,
+        "position": "after"
+      },
+      "items": [
+        {
+          "id": "search",
+          "type": "search",
+          "enabled": true,
+          "title": "Search",
+          "provider": "nominatim",
+          "attribution": "&copy; OpenStreetMap contributors | &copy; Nominatim"
+        },
+        {
+          "id": "layers",
+          "type": "layerTree",
+          "enabled": true,
+          "title": "Catalog",
+          "tree": [
+            {
+              "label": "Hoogwaterbescherming",
+              "expanded": true,
+              "children": [
+                {
+                  "label": "Dijkringgebieden (2010)",
+                  "layerId": "cd35f895-2af4-4634-b996-aa6d820b0a89"
+                },
+                {
+                  "label": "Dijken en dijkringen (2010)",
+                  "layerId": "40b82790-3ef6-40cc-a0ec-1"
+                },
+                {
+                  "label": "Dijken en duinen (2024)",
+                  "layerId": "40b82790-3ef6-40cc-a0ec-3",
+                  "checked": true
+                },
+                {
+                  "label": "Veiligheidsoordeel dijktrajecten",
+                  "layerId": "40b82790-3ef6-40cc-a0ec-4"
+                },
+                {
+                  "label": "Versterking kunstwerken '24-'29",
+                  "layerId": "40b82790-3ef6-40cc-a0ec-18768768"
+                },
+                {
+                  "label": "Versterking dijkvakken '24-'29",
+                  "layerId": "40b82790-3ef6-40cc-a0ec-5"
+                },
+                {
+                  "label": "Dijktrajectlabels",
+                  "layerId": "cd35f895-2af4-4634-b996-aa6d820b0a7d"
+                }
+              ]
+            },
+            {
+              "label": "Overstromingsrisico",
+              "children": [
+                {
+                  "label": "Overstromingsrisico",
+                  "type": "getcapabilities",
+                  "url": "https://kaart.edugis.nl/data/nederland/waterdieptes.xml",
+                  "tilecacheUrl": [
+                    "https://t1.edugis.nl/tiles/tilecache.py",
+                    "https://t2.edugis.nl/tiles/tilecache.py"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Achtergrond",
+              "children": [
+                {
+                  "label": "Topografisch | Water",
+                  "layerId": "brt-achtergrondkaart-water-tms-id",
+                  "checked": true,
+                  "selectionGroup": "basemap"
+                },
+                {
+                  "label": "Satelliet",
+                  "layerId": "esriworldimagery",
+                  "selectionGroup": "basemap",
+                  "checked": false
+                },
+                {
+                  "label": "Openstreetmap",
+                  "layerId": "openstreetmap",
+                  "selectionGroup": "basemap",
+                  "checked": false
+                },
+                {
+                  "label": "OSM Helder",
+                  "layerId": "osmbright",
+                  "selectionGroup": "basemap",
+                  "checked": false
+                },
+                {
+                  "label": "OSM Grijs",
+                  "layerId": "openstreetmapgray",
+                  "selectionGroup": "basemap",
+                  "checked": false
+                },
+                {
+                  "label": "OSM Donker",
+                  "layerId": "darkmatter",
+                  "selectionGroup": "basemap",
+                  "checked": false
+                }
+              ],
+              "selectionMode": "single",
+              "selectionGroup": "basemap",
+              "allowNone": false
+            }
+          ]
+        },
+        {
+          "id": "measure",
+          "type": "measure",
+          "enabled": true,
+          "title": "Measure"
+        },
+        {
+          "id": "info",
+          "type": "info",
+          "enabled": true,
+          "title": "Feature info"
+        },
+        {
+          "id": "3d",
+          "type": "3d",
+          "enabled": true,
+          "title": "3D"
+        },
+        {
+          "id": "draw",
+          "type": "draw",
+          "enabled": true,
+          "title": "Draw"
+        },
+        {
+          "id": "geolocation",
+          "type": "geolocation",
+          "enabled": true
+        }
+      ]
+    },
+    "attribution": {
+      "type": "attributionControl",
+      "enabled": true,
+      "position": "edge-bottom-right"
+    },
+    "coordinates": {
+      "type": "coordinates",
+      "enabled": true,
+      "position": "bottom-center"
+    },
+    "navigation": {
+      "type": "navigation",
+      "enabled": true,
+      "position": "bottom-right",
+      "direction": "vertical",
+      "orientation": "vertical"
+    },
+    "scale": {
+      "type": "scaleControl",
+      "enabled": true,
+      "position": "bottom-right",
+      "maxWidth": 140,
+      "margin": "0 0 5px 0"
+    },
+    "zoomLevel": {
+      "type": "zoomLevel",
+      "enabled": true,
+      "position": "bottom-left"
+    },
+    "spinner": {
+      "type": "spinner",
+      "enabled": true,
+      "position": "middle-center"
+    },
+    "legendToolbar": {
+      "type": "toolbar",
+      "enabled": true,
+      "position": "top-right",
+      "orientation": "vertical",
+      "tooltipPlacement": "left",
+      "panel": {
+        "enabled": true,
+        "position": "after",
+        "opened": false
+      },
+      "items": [
+        {
+          "id": "legend",
+          "type": "layerOverview",
+          "enabled": true,
+          "title": "Legend"
+        }
+      ]
+    }
+  }
+}
