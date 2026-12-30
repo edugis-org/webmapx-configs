@@ -1,0 +1,4449 @@
+{
+  "version": 0,
+  "project": {
+    "id": "toekomstkaart",
+    "title": "Toekomstkaart",
+    "description": "Converted from an EduGIS map configuration."
+  },
+  "map": {
+    "label": "Toekomstkaart",
+    "center": [
+      5.732,
+      52.23
+    ],
+    "zoom": 8.67,
+    "type": "maplibre",
+    "style": {
+      "version": 8,
+      "sources": {},
+      "layers": [],
+      "glyphs": "https://tiles.edugis.nl/glyphs/{fontstack}/{range}.pbf",
+      "sprite": "https://openmaptiles.github.io/osm-bright-gl-style/sprite"
+    }
+  },
+  "layerData": {
+    "sources": [
+      {
+        "id": "hoogteahn-new-20231210-source",
+        "type": "raster",
+        "service": "xyz",
+        "url": [
+          "https://tiles.edugis.nl/mapproxy/ahn_pdok/wmts/dsm_05m/spherical_mercator/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 512,
+        "minzoom": 0,
+        "maxzoom": 19,
+        "bounds": [
+          2.52713,
+          50.2129,
+          7.37403,
+          55.7212
+        ]
+      },
+      {
+        "id": "nl2100-source",
+        "type": "raster",
+        "service": "xyz",
+        "url": [
+          "https://tiles.edugis.nl/mapproxy/nl2100/wmts/nl2100/spherical_mercator/{z}/{x}/{y}.png"
+        ],
+        "bounds": [
+          3.20009,
+          50.7167,
+          7.27283,
+          53.5571
+        ]
+      },
+      {
+        "id": "esriworldimagery-source",
+        "type": "raster",
+        "service": "xyz",
+        "url": [
+          "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
+        ],
+        "tileSize": 256,
+        "maxzoom": 22,
+        "attribution": "ESRI World Imagery"
+      }
+    ],
+    "layers": [
+      {
+        "id": "57e1ac3a-102c-41b9-b6c1-a4a3176e86ea",
+        "title": "Deelgebieden",
+        "type": "style",
+        "sources": {
+          "source": {
+            "type": "geojson",
+            "data": {
+              "type": "FeatureCollection",
+              "features": [
+                {
+                  "id": "37497eb49a12b5ed0f588b70cea845ac",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 6,
+                    "name": "Gebied 6",
+                    "A": null
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.057370794293689,
+                        52.29583355176186
+                      ],
+                      [
+                        6.120917690274524,
+                        52.29583355176186
+                      ],
+                      [
+                        6.120913666961002,
+                        52.32201567947709
+                      ],
+                      [
+                        6.057366770980167,
+                        52.32201588428444
+                      ],
+                      [
+                        6.057366770980167,
+                        52.29584758059377
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "37497eb49a12b5ed0f588b70cea845ac",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 7,
+                    "name": "Gebied 7"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.077558626875657,
+                        52.26964998215735
+                      ],
+                      [
+                        6.141105522856492,
+                        52.26964998215735
+                      ],
+                      [
+                        6.14110149954297,
+                        52.29583210987258
+                      ],
+                      [
+                        6.077554603562135,
+                        52.29583231467993
+                      ],
+                      [
+                        6.077554603562135,
+                        52.26966401098926
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "37497eb49a12b5ed0f588b70cea845ac",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 8,
+                    "name": "Gebied 8"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.1123228428867264,
+                        52.24346064504596
+                      ],
+                      [
+                        6.175869738867561,
+                        52.24346064504596
+                      ],
+                      [
+                        6.175865715554039,
+                        52.26964277276119
+                      ],
+                      [
+                        6.112318819573204,
+                        52.26964297756854
+                      ],
+                      [
+                        6.112318819573204,
+                        52.24347467387787
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "37497eb49a12b5ed0f588b70cea845ac",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 9,
+                    "name": "Gebied 9"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.130714038198761,
+                        52.21728580959103
+                      ],
+                      [
+                        6.194260934179596,
+                        52.21728580959103
+                      ],
+                      [
+                        6.194256910866073,
+                        52.243467937306264
+                      ],
+                      [
+                        6.1307100148852385,
+                        52.24346814211361
+                      ],
+                      [
+                        6.1307100148852385,
+                        52.217299838422946
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "37497eb49a12b5ed0f588b70cea845ac",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 10,
+                    "name": "Gebied 10"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.137666775816967,
+                        52.191107443533184
+                      ],
+                      [
+                        6.201213671797802,
+                        52.191107443533184
+                      ],
+                      [
+                        6.20120964848428,
+                        52.217289571248415
+                      ],
+                      [
+                        6.137662752503445,
+                        52.217289776055765
+                      ],
+                      [
+                        6.137662752503445,
+                        52.1911214723651
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "37497eb49a12b5ed0f588b70cea845ac",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 11,
+                    "name": "Gebied 11"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.141846998060743,
+                        52.164954318581835
+                      ],
+                      [
+                        6.205393894041578,
+                        52.164954318581835
+                      ],
+                      [
+                        6.205389870728055,
+                        52.191136446297065
+                      ],
+                      [
+                        6.14184297474722,
+                        52.191136651104415
+                      ],
+                      [
+                        6.14184297474722,
+                        52.16496834741375
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "37497eb49a12b5ed0f588b70cea845ac",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 12,
+                    "name": "Gebied 12"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.137197285364948,
+                        52.1387319189067
+                      ],
+                      [
+                        6.200744181345783,
+                        52.1387319189067
+                      ],
+                      [
+                        6.200740158032261,
+                        52.16491404662193
+                      ],
+                      [
+                        6.137193262051426,
+                        52.16491425142928
+                      ],
+                      [
+                        6.137193262051426,
+                        52.13874594773861
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "37497eb49a12b5ed0f588b70cea845ac",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 13,
+                    "name": "Gebied 13"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.156923099021213,
+                        52.112537533460795
+                      ],
+                      [
+                        6.220469995002048,
+                        52.112537533460795
+                      ],
+                      [
+                        6.220465971688526,
+                        52.138719661176026
+                      ],
+                      [
+                        6.156919075707691,
+                        52.138719865983376
+                      ],
+                      [
+                        6.156919075707691,
+                        52.11255156229271
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "37497eb49a12b5ed0f588b70cea845ac",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 14,
+                    "name": "Gebied 14",
+                    "shape": "Line",
+                    "category": "default"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.177990250258766,
+                        52.112539945187315
+                      ],
+                      [
+                        6.177990250258766,
+                        52.07368694518732
+                      ],
+                      [
+                        6.220499250258766,
+                        52.07356094518732
+                      ],
+                      [
+                        6.220499250258766,
+                        52.112412945187316
+                      ],
+                      [
+                        6.177990250258766,
+                        52.11254194518732
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "6c442bb068e455097fe3f85b560e0139",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 2,
+                    "name": "Gebied 2"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.0990276263917735,
+                        52.42682124473686
+                      ],
+                      [
+                        6.1625745223726085,
+                        52.42682124473686
+                      ],
+                      [
+                        6.1625745223726085,
+                        52.40063909260422
+                      ],
+                      [
+                        6.0990276263917735,
+                        52.40063909260422
+                      ],
+                      [
+                        6.0990276263917735,
+                        52.42682124473686
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "61eec386bef3f59043feba3416e4b807",
+                  "type": "Feature",
+                  "properties": {},
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.091923350186647,
+                        52.39638930105866
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "6c442bb068e455097fe3f85b560e0139",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 1,
+                    "name": "Gebied 1"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.082302822705145,
+                        52.45289322435792
+                      ],
+                      [
+                        6.14584971868598,
+                        52.45289322435792
+                      ],
+                      [
+                        6.14584971868598,
+                        52.42671107222529
+                      ],
+                      [
+                        6.082302822705145,
+                        52.42671107222529
+                      ],
+                      [
+                        6.082302822705145,
+                        52.45289322435792
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "61eec386bef3f59043feba3416e4b807",
+                  "type": "Feature",
+                  "properties": {},
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.091923350186647,
+                        52.39638930105866
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "e900ae329e4ecef56bd2dcd844a11b9a",
+                  "type": "Feature",
+                  "properties": {},
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.067364774187155,
+                        52.42819636837004
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "6c442bb068e455097fe3f85b560e0139",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 4,
+                    "name": "Gebied 4"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.057124917165282,
+                        52.37437644945612
+                      ],
+                      [
+                        6.120671813146117,
+                        52.37437644945612
+                      ],
+                      [
+                        6.120671813146117,
+                        52.34819429732349
+                      ],
+                      [
+                        6.057124917165282,
+                        52.34819429732349
+                      ],
+                      [
+                        6.057124917165282,
+                        52.37437644945612
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "61eec386bef3f59043feba3416e4b807",
+                  "type": "Feature",
+                  "properties": {},
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.091923350186647,
+                        52.39638930105866
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "763bf30921da43054d70dda29feff447",
+                  "type": "Feature",
+                  "properties": {},
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        5.974479654311608,
+                        52.43149967417483
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "6c442bb068e455097fe3f85b560e0139",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 5,
+                    "name": "Gebied 5"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.057378912594288,
+                        52.34816534355352
+                      ],
+                      [
+                        6.120925808575123,
+                        52.34816534355352
+                      ],
+                      [
+                        6.120925808575123,
+                        52.321983191420884
+                      ],
+                      [
+                        6.057378912594288,
+                        52.321983191420884
+                      ],
+                      [
+                        6.057378912594288,
+                        52.34816534355352
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "61eec386bef3f59043feba3416e4b807",
+                  "type": "Feature",
+                  "properties": {},
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.091923350186647,
+                        52.39638930105866
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "6c442bb068e455097fe3f85b560e0139",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 3,
+                    "name": "Gebied 3"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.098962426185608,
+                        52.400644929609655
+                      ],
+                      [
+                        6.162509322166443,
+                        52.400644929609655
+                      ],
+                      [
+                        6.162509322166443,
+                        52.37446277747702
+                      ],
+                      [
+                        6.098962426185608,
+                        52.37446277747702
+                      ],
+                      [
+                        6.098962426185608,
+                        52.400644929609655
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                },
+                {
+                  "id": "61eec386bef3f59043feba3416e4b807",
+                  "type": "Feature",
+                  "properties": {},
+                  "geometry": {
+                    "coordinates": [
+                      [
+                        6.091923350186647,
+                        52.39638930105866
+                      ]
+                    ],
+                    "type": "LineString"
+                  }
+                }
+              ]
+            },
+            "attribution": "EduGIS"
+          }
+        },
+        "layers": [
+          {
+            "id": "57e1ac3a-102c-41b9-b6c1-a4a3176e86ea-layer",
+            "type": "line",
+            "source": "source",
+            "paint": {
+              "line-color": "#000",
+              "line-width": 3
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Deelgebieden",
+          "abstract": "Deze kaartlaag toont de onderzoeksgebieden. Ze zijn genummerd van 1 t/m 14 van Noord naar Zuid. Je kunt ook met de i-knop het nummer achterhalen.",
+          "attributes": {
+            "translations": [
+              {
+                "name": "Deelgebieden",
+                "translation": "Deelgebieden"
+              }
+            ]
+          },
+          "properties": [
+            {
+              "name": "id",
+              "type": "number"
+            },
+            {
+              "name": "A",
+              "type": "string"
+            }
+          ],
+          "visible": true,
+          "userlayer": true,
+          "label": "Deelgebieden"
+        }
+      },
+      {
+        "id": "cc92a2f3-1f7e-432f-84e4-e554bad02e4e",
+        "title": "Deelgebieden labels",
+        "type": "style",
+        "sources": {
+          "source": {
+            "type": "geojson",
+            "data": {
+              "type": "FeatureCollection",
+              "features": [
+                {
+                  "id": "91db0284d39dfde8b44bc8415f416b18",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 2,
+                    "title": "1"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.114017079603258,
+                      52.440720250968326
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "ba7954bb38d11801cfa1f110ea0e2601",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 3,
+                    "title": "2"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.128594073857698,
+                      52.41358660602475
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "638a0b32b03f1676df719301ffda9344",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 4,
+                    "title": "3"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.129361284082108,
+                      52.387840995044314
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "fbf0d925d3d7b2bdaf14fb512a0ad140",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 5,
+                    "title": "4"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.087164721766328,
+                      52.3611433261309
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "7d93e3b029373d79eec0a0a4092bd0df",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 6,
+                    "title": "5"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.087931931990795,
+                      52.334898318756785
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "0a116d69f737860c621ce5f010aee203",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 7,
+                    "title": "6"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.089466352438222,
+                      52.308637728103236
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "38a676fe767fe3a77e4d5a047c9502d9",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 8,
+                    "title": "7"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.107879397812013,
+                      52.28330025379421
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "0989baf62afbca49a149370ec8048c9b",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 9,
+                    "title": "8"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.143171068112025,
+                      52.25794828261155
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "77906c3f37ca363c1bbb9bca6287b6c8",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 10,
+                    "title": "9"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.163118533933243,
+                      52.229762419188546
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "40dee77a58dcb6d9e1adeff4fd022bf3",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 11,
+                    "title": "10"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.170023425952081,
+                      52.20532018706197
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "bbf95d32b71702a99a876d500589b5f1",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 12,
+                    "title": "11"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.170790636176548,
+                      52.17757136368499
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "63288d63d6b2cfdd92502373e67a9892",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 13,
+                    "title": "12"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.169256215729121,
+                      52.15310041233934
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "e738d66e8c1861ed0e824a6e86fafa90",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 14,
+                    "title": "13"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.186134840653949,
+                      52.12626102277247
+                    ],
+                    "type": "Point"
+                  }
+                },
+                {
+                  "id": "d71bb3f0b3aca10c283e253d694ebdb0",
+                  "type": "Feature",
+                  "properties": {
+                    "id": 15,
+                    "title": "14"
+                  },
+                  "geometry": {
+                    "coordinates": [
+                      6.198410204237888,
+                      52.095634961364084
+                    ],
+                    "type": "Point"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "layers": [
+          {
+            "id": "cc92a2f3-1f7e-432f-84e4-e554bad02e4e-layer",
+            "type": "symbol",
+            "source": "source",
+            "paint": {
+              "text-color": "rgba(106.474,233.706,196.825,1)",
+              "text-halo-color": "black",
+              "text-halo-width": 0.5,
+              "text-halo-blur": 0
+            },
+            "layout": {
+              "text-field": "{title}",
+              "text-font": [
+                "Open Sans Semibold",
+                "Arial Unicode MS Bold"
+              ],
+              "text-offset": [
+                0,
+                -0.6
+              ],
+              "text-anchor": "top",
+              "text-size": [
+                "interpolate",
+                [
+                  "linear"
+                ],
+                [
+                  "zoom"
+                ],
+                7,
+                5,
+                9,
+                30,
+                11,
+                50,
+                13,
+                100
+              ]
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Deelgebieden labels",
+          "reference": false,
+          "visible": true,
+          "properties": [
+            {
+              "name": "id",
+              "type": "number"
+            },
+            {
+              "name": "title",
+              "type": "string"
+            }
+          ],
+          "userlayer": true,
+          "cansave": true,
+          "label": "Deelgebieden labels"
+        }
+      },
+      {
+        "id": "placenames-and-pois-poi",
+        "title": "Plaatsnamen",
+        "type": "style",
+        "sources": {
+          "openmaptiles_poiname": {
+            "type": "vector",
+            "url": "https://saturnus.geodan.nl/openmaptiles/data/v3.json"
+          }
+        },
+        "layers": [
+          {
+            "id": "place-village_poi",
+            "type": "symbol",
+            "metadata": {
+              "title": "kleinere plaats",
+              "attributes": {
+                "allowedattributes": [
+                  "class",
+                  "name",
+                  "name:nl",
+                  "name:latin",
+                  "rank"
+                ],
+                "translations": [
+                  {
+                    "name": "class",
+                    "translation": "soort"
+                  },
+                  {
+                    "name": "name",
+                    "translation": "naam"
+                  },
+                  {
+                    "name": "name:nl",
+                    "translation": "naam (nl)"
+                  },
+                  {
+                    "name": "name:latin",
+                    "translation": "naam (latijns schrift)"
+                  },
+                  {
+                    "name": "rank",
+                    "translation": "rangorde"
+                  }
+                ]
+              }
+            },
+            "source": "openmaptiles_poiname",
+            "source-layer": "place",
+            "filter": [
+              "==",
+              "class",
+              "village"
+            ],
+            "layout": {
+              "text-font": [
+                "Noto Sans Regular"
+              ],
+              "text-size": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    10,
+                    12
+                  ],
+                  [
+                    15,
+                    22
+                  ]
+                ]
+              },
+              "text-field": [
+                "concat",
+                [
+                  "coalesce",
+                  [
+                    "get",
+                    "name:nl"
+                  ],
+                  [
+                    "get",
+                    "name:latin"
+                  ]
+                ],
+                "\n",
+                [
+                  "get",
+                  "name:nonlatin"
+                ]
+              ],
+              "text-offset": [
+                0,
+                -0.5
+              ],
+              "text-max-width": 8,
+              "visibility": "visible"
+            },
+            "paint": {
+              "text-color": "#FFFFFF",
+              "text-halo-width": 0.5,
+              "text-halo-color": "#000000"
+            }
+          },
+          {
+            "id": "place-town_poi",
+            "type": "symbol",
+            "metadata": {
+              "title": "plaats",
+              "attributes": {
+                "allowedattributes": [
+                  "class",
+                  "name",
+                  "name:nl",
+                  "name:latin",
+                  "rank"
+                ],
+                "translations": [
+                  {
+                    "name": "class",
+                    "translation": "soort"
+                  },
+                  {
+                    "name": "name",
+                    "translation": "naam"
+                  },
+                  {
+                    "name": "name:nl",
+                    "translation": "naam (nl)"
+                  },
+                  {
+                    "name": "name:latin",
+                    "translation": "naam (latijns schrift)"
+                  },
+                  {
+                    "name": "rank",
+                    "translation": "rangorde"
+                  }
+                ]
+              }
+            },
+            "source": "openmaptiles_poiname",
+            "source-layer": "place",
+            "filter": [
+              "==",
+              "class",
+              "town"
+            ],
+            "layout": {
+              "text-font": [
+                "Noto Sans Regular"
+              ],
+              "text-size": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    10,
+                    14
+                  ],
+                  [
+                    15,
+                    24
+                  ]
+                ]
+              },
+              "text-field": [
+                "concat",
+                [
+                  "coalesce",
+                  [
+                    "get",
+                    "name:nl"
+                  ],
+                  [
+                    "get",
+                    "name:latin"
+                  ]
+                ],
+                "\n",
+                [
+                  "get",
+                  "name:nonlatin"
+                ]
+              ],
+              "text-offset": [
+                0,
+                -0.5
+              ],
+              "text-max-width": 8,
+              "visibility": "visible"
+            },
+            "paint": {
+              "text-color": "#FFFFFF",
+              "text-halo-width": 0.5,
+              "text-halo-color": "#000000"
+            }
+          },
+          {
+            "id": "place-city_poi",
+            "type": "symbol",
+            "metadata": {
+              "title": "stad",
+              "attributes": {
+                "allowedattributes": [
+                  "class",
+                  "name",
+                  "name:nl",
+                  "name:latin",
+                  "rank"
+                ],
+                "translations": [
+                  {
+                    "name": "class",
+                    "translation": "soort"
+                  },
+                  {
+                    "name": "name",
+                    "translation": "naam"
+                  },
+                  {
+                    "name": "name:nl",
+                    "translation": "naam (nl)"
+                  },
+                  {
+                    "name": "name:latin",
+                    "translation": "naam (latijns schrift)"
+                  },
+                  {
+                    "name": "rank",
+                    "translation": "rangorde"
+                  }
+                ]
+              }
+            },
+            "source": "openmaptiles_poiname",
+            "source-layer": "place",
+            "filter": [
+              "all",
+              [
+                "!=",
+                "capital",
+                2
+              ],
+              [
+                "==",
+                "class",
+                "city"
+              ]
+            ],
+            "layout": {
+              "text-font": [
+                "Noto Sans Regular"
+              ],
+              "text-size": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    7,
+                    14
+                  ],
+                  [
+                    11,
+                    24
+                  ]
+                ]
+              },
+              "text-field": [
+                "concat",
+                [
+                  "coalesce",
+                  [
+                    "get",
+                    "name:nl"
+                  ],
+                  [
+                    "get",
+                    "name:latin"
+                  ]
+                ],
+                "\n",
+                [
+                  "get",
+                  "name:nonlatin"
+                ]
+              ],
+              "text-offset": [
+                0,
+                -0.5
+              ],
+              "text-max-width": 8,
+              "visibility": "visible"
+            },
+            "paint": {
+              "text-color": "#FFFFFF",
+              "text-halo-width": 0.5,
+              "text-halo-color": "#000000"
+            }
+          },
+          {
+            "id": "place-city-capital_poi",
+            "type": "symbol",
+            "metadata": {
+              "title": "hoofdstad",
+              "attributes": {
+                "allowedattributes": [
+                  "class",
+                  "name",
+                  "name:nl",
+                  "name:latin",
+                  "rank"
+                ],
+                "translations": [
+                  {
+                    "name": "class",
+                    "translation": "soort"
+                  },
+                  {
+                    "name": "name",
+                    "translation": "naam"
+                  },
+                  {
+                    "name": "name:nl",
+                    "translation": "naam (nl)"
+                  },
+                  {
+                    "name": "name:latin",
+                    "translation": "naam (latijns schrift)"
+                  },
+                  {
+                    "name": "rank",
+                    "translation": "rangorde"
+                  }
+                ]
+              }
+            },
+            "source": "openmaptiles_poiname",
+            "source-layer": "place",
+            "filter": [
+              "all",
+              [
+                "==",
+                "capital",
+                2
+              ],
+              [
+                "==",
+                "class",
+                "city"
+              ]
+            ],
+            "layout": {
+              "text-font": [
+                "Noto Sans Regular"
+              ],
+              "text-size": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    7,
+                    14
+                  ],
+                  [
+                    11,
+                    24
+                  ]
+                ]
+              },
+              "text-field": [
+                "concat",
+                [
+                  "coalesce",
+                  [
+                    "get",
+                    "name:nl"
+                  ],
+                  [
+                    "get",
+                    "name:latin"
+                  ]
+                ],
+                "\n",
+                [
+                  "get",
+                  "name:nonlatin"
+                ]
+              ],
+              "text-max-width": 8,
+              "icon-image": "star_11",
+              "text-offset": [
+                0.4,
+                0
+              ],
+              "icon-size": 0.8,
+              "text-anchor": "left",
+              "visibility": "visible"
+            },
+            "paint": {
+              "text-color": "#FFFFFF",
+              "text-halo-width": 0.5,
+              "text-halo-color": "#000000"
+            }
+          }
+        ],
+        "metadata": {
+          "serviceCheck": {
+            "result": false,
+            "pending": false,
+            "messages": [],
+            "tests": []
+          },
+          "label": "Plaatsnamen"
+        }
+      },
+      {
+        "id": "osm-bright-water",
+        "title": "Water",
+        "type": "style",
+        "sources": {
+          "openmaptiles": {
+            "type": "vector",
+            "url": "https://saturnus.geodan.nl/openmaptiles/data/v3.json"
+          }
+        },
+        "layers": [
+          {
+            "id": "water3",
+            "type": "fill",
+            "metadata": {
+              "title": "Water",
+              "abstract": "Deze kaartlaag toont alle wateren in het gebied. Je ziet hier een gemiddeld waterpeil van de IJssel. Bij hoogwater lopen de uiterwaarden vol tot aan de dijk.",
+              "styletitle": "Water en waterwegen",
+              "styleid": "osm-bright-water",
+              "userlayer": true,
+              "boundspos": ""
+            },
+            "source": "openmaptiles",
+            "source-layer": "water",
+            "layout": {
+              "visibility": "visible"
+            },
+            "paint": {
+              "fill-color": "hsla(201, 57%, 48%, 0.67)"
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Water",
+          "styleid": "osm-bright-water",
+          "styletitle": "Water en waterwegen",
+          "reference": false,
+          "label": "Water"
+        }
+      },
+      {
+        "id": "4eb259dc-f137-4a57-89e0-81dc9aad6b15",
+        "title": "Dijken en dijkringen",
+        "type": "style",
+        "sources": {
+          "source": {
+            "type": "vector",
+            "tiles": [
+              "https://tiles.edugis.nl/data/public.dijken_en_dijkringen_geo/mvt/{z}/{x}/{y}?geom_column=geom&columns=dijkrnr1,dijkrnr2,vb_wk_na,nm_water1,nm_water2,wk_type,categorie,dijkr1,dijkr2,beheerder,dreiging1,dreiging2,norm,length,bronbest,provnaam,status,beheer_id&include_nulls=0"
+            ],
+            "bounds": [
+              3.35838179360336,
+              50.7754966724614,
+              7.21770892057985,
+              53.4958782167765
+            ]
+          }
+        },
+        "layers": [
+          {
+            "id": "4eb259dc-f137-4a57-89e0-81dc9aad6b15-layer",
+            "type": "line",
+            "source": "source",
+            "source-layer": "public.dijken_en_dijkringen_geo",
+            "paint": {
+              "line-color": [
+                "match",
+                [
+                  "get",
+                  "norm"
+                ],
+                "1:10000",
+                "rgba(139, 0, 0, 1)",
+                "1:4000",
+                "rgba(178, 34, 34, 1)",
+                "1:2000",
+                "rgba(220, 20, 60, 1)",
+                "1:1250",
+                "rgba(240, 128, 128, 1)",
+                "1:250",
+                "rgba(255, 182, 193, 1)",
+                "nvt",
+                "rgba(110, 110, 110, 1)",
+                "#000000"
+              ],
+              "line-width": 4.4
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Dijken",
+          "abstract": "Deze winterdijken (bandijken) vormen dijkringen en beschermen de dorpen in het binnendijksgebied en houden het water buitendijks. ",
+          "visible": true,
+          "userlayer": true,
+          "label": "Dijken en dijkringen"
+        }
+      },
+      {
+        "id": "8a9ed789-7fbf-487f-94fe-b410f7097f5c",
+        "title": "Landgebruik",
+        "type": "style",
+        "sources": {
+          "source": {
+            "type": "vector",
+            "tiles": [
+              "https://tiles.edugis.nl/data/public.brp_gewaspercelen/mvt/{z}/{x}/{y}?geom_column=geom&columns=cat_gewascategorie,gws_gewas&include_nulls=0"
+            ],
+            "bounds": [
+              3.35968319050413,
+              50.7504183297393,
+              7.22437988337675,
+              53.4970302784049
+            ]
+          }
+        },
+        "layers": [
+          {
+            "id": "8a9ed789-7fbf-487f-94fe-b410f7097f5c-layer",
+            "type": "fill",
+            "source": "source",
+            "source-layer": "public.brp_gewaspercelen",
+            "minzoom": 9,
+            "paint": {
+              "fill-color": [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "cat_gewascategorie"
+                  ],
+                  "Grasland"
+                ],
+                "#a3ff73",
+                [
+                  "==",
+                  [
+                    "get",
+                    "cat_gewascategorie"
+                  ],
+                  "Natuurterrein"
+                ],
+                "#38a800",
+                [
+                  "==",
+                  [
+                    "get",
+                    "cat_gewascategorie"
+                  ],
+                  "Braakland"
+                ],
+                "#d4c39f",
+                [
+                  "==",
+                  [
+                    "get",
+                    "gws_gewas"
+                  ],
+                  "Maïs, snij-"
+                ],
+                "#662506",
+                [
+                  "==",
+                  [
+                    "get",
+                    "gws_gewas"
+                  ],
+                  "Tarwe, winter-"
+                ],
+                "#993404",
+                [
+                  "==",
+                  [
+                    "get",
+                    "gws_gewas"
+                  ],
+                  "Aardappelen, consumptie"
+                ],
+                "#cc4c02",
+                [
+                  "==",
+                  [
+                    "get",
+                    "gws_gewas"
+                  ],
+                  "Bieten, suiker-"
+                ],
+                "#ec7014",
+                [
+                  "==",
+                  [
+                    "get",
+                    "gws_gewas"
+                  ],
+                  "Gerst, zomer-"
+                ],
+                "#fe9929",
+                [
+                  "==",
+                  [
+                    "get",
+                    "gws_gewas"
+                  ],
+                  "Aardappelen, zetmeel "
+                ],
+                "#fec44f",
+                [
+                  "==",
+                  [
+                    "get",
+                    "gws_gewas"
+                  ],
+                  "Tarwe, zomer-"
+                ],
+                "#fee391",
+                [
+                  "==",
+                  [
+                    "get",
+                    "cat_gewascategorie"
+                  ],
+                  "Bouwland"
+                ],
+                "#ffffbe",
+                [
+                  "==",
+                  [
+                    "get",
+                    "cat_gewascategorie"
+                  ],
+                  "Overige"
+                ],
+                "#b2b2b2",
+                "#ffed6f"
+              ],
+              "fill-outline-color": "white",
+              "fill-opacity": 0.5
+            }
+          }
+        ],
+        "metadata": {
+          "abstract": "Je ziet landbouwpercelen met daaraan gekoppeld het geteelde gewas. De gebruiker van het perceel dient jaarlijks zijn actuele gewaspercelen in te tekenen en aan te geven welk gewas wordt geteeld op het betreffende perceel.",
+          "attributes": {
+            "translations": [
+              {
+                "name": "gws_gewas",
+                "translation": "gewas"
+              }
+            ]
+          },
+          "title": "Landgebruik",
+          "reference": false,
+          "userlayer": true,
+          "label": "Landgebruik"
+        }
+      },
+      {
+        "id": "osm-bright-buildings-topo",
+        "title": "Gebouwen",
+        "type": "style",
+        "sources": {
+          "openmaptiles": {
+            "type": "vector",
+            "url": "https://saturnus.geodan.nl/openmaptiles/data/v3.json"
+          }
+        },
+        "layers": [
+          {
+            "id": "building-topo",
+            "type": "fill",
+            "metadata": {
+              "title": "Gebouwen",
+              "abstract": "De kaartlaag toont de huidige locatie van gebouwen. Zoom in voor meer detail.",
+              "mapbox:group": "1444849364238.8171",
+              "styletitle": "Gebouwen",
+              "styleid": "osm-bright-buildings-topo",
+              "userlayer": true,
+              "boundspos": ""
+            },
+            "source": "openmaptiles",
+            "source-layer": "building",
+            "minzoom": 12,
+            "paint": {
+              "fill-color": {
+                "base": 1,
+                "stops": [
+                  [
+                    15.5,
+                    "#FFC107"
+                  ],
+                  [
+                    16,
+                    "#FFC107"
+                  ]
+                ]
+              },
+              "fill-antialias": true
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Gebouwen",
+          "abstract": "De kaartlaag toont de huidige situatie van bebouwing. Zoom verder in als je de gegevens niet ziet.",
+          "styleid": "osm-bright-buildings-topo",
+          "styletitle": "Gebouwen",
+          "reference": false,
+          "label": "Gebouwen"
+        }
+      },
+      {
+        "id": "all-roads-allroads-wegen",
+        "title": "Wegen",
+        "type": "style",
+        "sources": {
+          "openmaptiles": {
+            "type": "vector",
+            "url": "https://saturnus.geodan.nl/openmaptiles/data/v3.json"
+          }
+        },
+        "layers": [
+          {
+            "id": "tunnel-service-track-casing_allroads_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "tunnel"
+              ],
+              [
+                "in",
+                "class",
+                "service",
+                "track"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#cfcdca",
+              "line-dasharray": [
+                0.5,
+                0.25
+              ],
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    15,
+                    1
+                  ],
+                  [
+                    16,
+                    4
+                  ],
+                  [
+                    20,
+                    11
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "tunnel-minor-casing_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "tunnel"
+              ],
+              [
+                "==",
+                "class",
+                "minor"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#cfcdca",
+              "line-opacity": {
+                "stops": [
+                  [
+                    12,
+                    0
+                  ],
+                  [
+                    12.5,
+                    1
+                  ]
+                ]
+              },
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    12,
+                    0.5
+                  ],
+                  [
+                    13,
+                    1
+                  ],
+                  [
+                    14,
+                    4
+                  ],
+                  [
+                    20,
+                    15
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "tunnel-secondary-tertiary-casing_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "tunnel"
+              ],
+              [
+                "in",
+                "class",
+                "secondary",
+                "tertiary"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-opacity": 1,
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    8,
+                    1.5
+                  ],
+                  [
+                    20,
+                    17
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "tunnel-trunk-primary-casing_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "tunnel"
+              ],
+              [
+                "in",
+                "class",
+                "primary",
+                "trunk"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    5,
+                    0.4
+                  ],
+                  [
+                    6,
+                    0.6
+                  ],
+                  [
+                    7,
+                    1.5
+                  ],
+                  [
+                    20,
+                    22
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "tunnel-motorway-casing_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "tunnel"
+              ],
+              [
+                "==",
+                "class",
+                "motorway"
+              ]
+            ],
+            "layout": {
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-dasharray": [
+                0.5,
+                0.25
+              ],
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    5,
+                    0.4
+                  ],
+                  [
+                    6,
+                    0.6
+                  ],
+                  [
+                    7,
+                    1.5
+                  ],
+                  [
+                    20,
+                    22
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "tunnel-path_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "$type",
+                "LineString"
+              ],
+              [
+                "all",
+                [
+                  "==",
+                  "brunnel",
+                  "tunnel"
+                ],
+                [
+                  "==",
+                  "class",
+                  "path"
+                ]
+              ]
+            ],
+            "paint": {
+              "line-color": "#cba",
+              "line-dasharray": [
+                1.5,
+                0.75
+              ],
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    15,
+                    1.2
+                  ],
+                  [
+                    20,
+                    4
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "tunnel-service-track_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "tunnel"
+              ],
+              [
+                "in",
+                "class",
+                "service",
+                "track"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#fff",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    15.5,
+                    0
+                  ],
+                  [
+                    16,
+                    2
+                  ],
+                  [
+                    20,
+                    7.5
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "tunnel-minor_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "tunnel"
+              ],
+              [
+                "==",
+                "class",
+                "minor"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#fff",
+              "line-opacity": 1,
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    13.5,
+                    0
+                  ],
+                  [
+                    14,
+                    2.5
+                  ],
+                  [
+                    20,
+                    11.5
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "tunnel-secondary-tertiary_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "tunnel"
+              ],
+              [
+                "in",
+                "class",
+                "secondary",
+                "tertiary"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#fff4c6",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    6.5,
+                    0
+                  ],
+                  [
+                    7,
+                    0.5
+                  ],
+                  [
+                    20,
+                    10
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "tunnel-trunk-primary_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "tunnel"
+              ],
+              [
+                "in",
+                "class",
+                "primary",
+                "trunk"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#fff4c6",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    6.5,
+                    0
+                  ],
+                  [
+                    7,
+                    0.5
+                  ],
+                  [
+                    20,
+                    18
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "tunnel-motorway_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "tunnel"
+              ],
+              [
+                "==",
+                "class",
+                "motorway"
+              ]
+            ],
+            "layout": {
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "#ffdaa6",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    6.5,
+                    0
+                  ],
+                  [
+                    7,
+                    0.5
+                  ],
+                  [
+                    20,
+                    18
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "ferry_allroads_wegen",
+            "type": "line",
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "minzoom": 4,
+            "filter": [
+              "all",
+              [
+                "in",
+                "class",
+                "ferry"
+              ]
+            ],
+            "layout": {
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "rgba(108, 159, 182, 1)",
+              "line-width": 1.1,
+              "line-dasharray": [
+                2,
+                2
+              ]
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-area_allroads_wegen",
+            "type": "fill",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "==",
+              "$type",
+              "Polygon"
+            ],
+            "layout": {
+              "visibility": "visible"
+            },
+            "paint": {
+              "fill-color": "hsla(0, 0%, 89%, 0.56)",
+              "fill-outline-color": "#cfcdca",
+              "fill-opacity": 0.9,
+              "fill-antialias": false
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-motorway-link-casing_allroads_wegen",
+            "type": "line",
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "minzoom": 12,
+            "filter": [
+              "all",
+              [
+                "!in",
+                "brunnel",
+                "bridge",
+                "tunnel"
+              ],
+              [
+                "==",
+                "class",
+                "motorway_link"
+              ]
+            ],
+            "layout": {
+              "line-cap": "round",
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-opacity": 1,
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    12,
+                    1
+                  ],
+                  [
+                    13,
+                    3
+                  ],
+                  [
+                    14,
+                    4
+                  ],
+                  [
+                    20,
+                    15
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-link-casing_allroads_wegen",
+            "type": "line",
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "minzoom": 13,
+            "filter": [
+              "all",
+              [
+                "!in",
+                "brunnel",
+                "bridge",
+                "tunnel"
+              ],
+              [
+                "in",
+                "class",
+                "primary_link",
+                "secondary_link",
+                "tertiary_link",
+                "trunk_link"
+              ]
+            ],
+            "layout": {
+              "line-cap": "round",
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-opacity": 1,
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    12,
+                    1
+                  ],
+                  [
+                    13,
+                    3
+                  ],
+                  [
+                    14,
+                    4
+                  ],
+                  [
+                    20,
+                    15
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-minor-casing_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "$type",
+                "LineString"
+              ],
+              [
+                "all",
+                [
+                  "!=",
+                  "brunnel",
+                  "tunnel"
+                ],
+                [
+                  "in",
+                  "class",
+                  "minor",
+                  "service",
+                  "track"
+                ]
+              ]
+            ],
+            "layout": {
+              "line-cap": "round",
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#cfcdca",
+              "line-opacity": {
+                "stops": [
+                  [
+                    12,
+                    0
+                  ],
+                  [
+                    12.5,
+                    1
+                  ]
+                ]
+              },
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    12,
+                    0.5
+                  ],
+                  [
+                    13,
+                    1
+                  ],
+                  [
+                    14,
+                    4
+                  ],
+                  [
+                    20,
+                    15
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-secondary-tertiary-casing_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "!in",
+                "brunnel",
+                "bridge",
+                "tunnel"
+              ],
+              [
+                "in",
+                "class",
+                "secondary",
+                "tertiary"
+              ]
+            ],
+            "layout": {
+              "line-cap": "butt",
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-opacity": 1,
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    8,
+                    1.5
+                  ],
+                  [
+                    20,
+                    17
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-primary-casing_allroads_wegen",
+            "type": "line",
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "minzoom": 5,
+            "filter": [
+              "all",
+              [
+                "!in",
+                "brunnel",
+                "bridge",
+                "tunnel"
+              ],
+              [
+                "in",
+                "class",
+                "primary"
+              ]
+            ],
+            "layout": {
+              "line-cap": "butt",
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-opacity": {
+                "stops": [
+                  [
+                    7,
+                    0
+                  ],
+                  [
+                    8,
+                    1
+                  ]
+                ]
+              },
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    7,
+                    0
+                  ],
+                  [
+                    8,
+                    0.6
+                  ],
+                  [
+                    9,
+                    1.5
+                  ],
+                  [
+                    20,
+                    22
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-trunk-casing_allroads_wegen",
+            "type": "line",
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "minzoom": 5,
+            "filter": [
+              "all",
+              [
+                "!in",
+                "brunnel",
+                "bridge",
+                "tunnel"
+              ],
+              [
+                "in",
+                "class",
+                "trunk"
+              ]
+            ],
+            "layout": {
+              "line-cap": "butt",
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-opacity": {
+                "stops": [
+                  [
+                    5,
+                    0
+                  ],
+                  [
+                    6,
+                    1
+                  ]
+                ]
+              },
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    5,
+                    0
+                  ],
+                  [
+                    6,
+                    0.6
+                  ],
+                  [
+                    7,
+                    1.5
+                  ],
+                  [
+                    20,
+                    22
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-motorway-casing_allroads_wegen",
+            "type": "line",
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "minzoom": 4,
+            "filter": [
+              "all",
+              [
+                "!in",
+                "brunnel",
+                "bridge",
+                "tunnel"
+              ],
+              [
+                "==",
+                "class",
+                "motorway"
+              ]
+            ],
+            "layout": {
+              "line-cap": "butt",
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    5,
+                    0.4
+                  ],
+                  [
+                    6,
+                    0.6
+                  ],
+                  [
+                    7,
+                    1.5
+                  ],
+                  [
+                    20,
+                    22
+                  ]
+                ]
+              },
+              "line-opacity": {
+                "stops": [
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    5,
+                    1
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-path_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "$type",
+                "LineString"
+              ],
+              [
+                "all",
+                [
+                  "!in",
+                  "brunnel",
+                  "bridge",
+                  "tunnel"
+                ],
+                [
+                  "==",
+                  "class",
+                  "path"
+                ]
+              ]
+            ],
+            "paint": {
+              "line-color": "#cba",
+              "line-dasharray": [
+                1.5,
+                0.75
+              ],
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    15,
+                    1.2
+                  ],
+                  [
+                    20,
+                    4
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-motorway-link_allroads_wegen",
+            "type": "line",
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "minzoom": 12,
+            "filter": [
+              "all",
+              [
+                "!in",
+                "brunnel",
+                "bridge",
+                "tunnel"
+              ],
+              [
+                "==",
+                "class",
+                "motorway_link"
+              ]
+            ],
+            "layout": {
+              "line-cap": "round",
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#fc8",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    12.5,
+                    0
+                  ],
+                  [
+                    13,
+                    1.5
+                  ],
+                  [
+                    14,
+                    2.5
+                  ],
+                  [
+                    20,
+                    11.5
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-link_allroads_wegen",
+            "type": "line",
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "minzoom": 13,
+            "filter": [
+              "all",
+              [
+                "!in",
+                "brunnel",
+                "bridge",
+                "tunnel"
+              ],
+              [
+                "in",
+                "class",
+                "primary_link",
+                "secondary_link",
+                "tertiary_link",
+                "trunk_link"
+              ]
+            ],
+            "layout": {
+              "line-cap": "round",
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "#fea",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    12.5,
+                    0
+                  ],
+                  [
+                    13,
+                    1.5
+                  ],
+                  [
+                    14,
+                    2.5
+                  ],
+                  [
+                    20,
+                    11.5
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-minor_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "$type",
+                "LineString"
+              ],
+              [
+                "all",
+                [
+                  "!=",
+                  "brunnel",
+                  "tunnel"
+                ],
+                [
+                  "in",
+                  "class",
+                  "minor",
+                  "service",
+                  "track"
+                ]
+              ]
+            ],
+            "layout": {
+              "line-cap": "round",
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#fff",
+              "line-opacity": 1,
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    13.5,
+                    0
+                  ],
+                  [
+                    14,
+                    2.5
+                  ],
+                  [
+                    20,
+                    11.5
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-secondary-tertiary_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "!in",
+                "brunnel",
+                "bridge",
+                "tunnel"
+              ],
+              [
+                "in",
+                "class",
+                "secondary",
+                "tertiary"
+              ]
+            ],
+            "layout": {
+              "line-cap": "round",
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "#fea",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    6.5,
+                    0
+                  ],
+                  [
+                    8,
+                    0.5
+                  ],
+                  [
+                    20,
+                    13
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-primary_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "$type",
+                "LineString"
+              ],
+              [
+                "all",
+                [
+                  "!in",
+                  "brunnel",
+                  "bridge",
+                  "tunnel"
+                ],
+                [
+                  "in",
+                  "class",
+                  "primary"
+                ]
+              ]
+            ],
+            "layout": {
+              "line-cap": "round",
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "#fea",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    8.5,
+                    0
+                  ],
+                  [
+                    9,
+                    0.5
+                  ],
+                  [
+                    20,
+                    18
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-trunk_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "$type",
+                "LineString"
+              ],
+              [
+                "all",
+                [
+                  "!in",
+                  "brunnel",
+                  "bridge",
+                  "tunnel"
+                ],
+                [
+                  "in",
+                  "class",
+                  "trunk"
+                ]
+              ]
+            ],
+            "layout": {
+              "line-cap": "round",
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "#fea",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    6.5,
+                    0
+                  ],
+                  [
+                    7,
+                    0.5
+                  ],
+                  [
+                    20,
+                    18
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "highway-motorway_allroads_wegen",
+            "type": "line",
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "minzoom": 5,
+            "filter": [
+              "all",
+              [
+                "==",
+                "$type",
+                "LineString"
+              ],
+              [
+                "all",
+                [
+                  "!in",
+                  "brunnel",
+                  "bridge",
+                  "tunnel"
+                ],
+                [
+                  "==",
+                  "class",
+                  "motorway"
+                ]
+              ]
+            ],
+            "layout": {
+              "line-cap": "round",
+              "line-join": "round",
+              "visibility": "visible"
+            },
+            "paint": {
+              "line-color": "#fc8",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    6.5,
+                    0
+                  ],
+                  [
+                    7,
+                    0.5
+                  ],
+                  [
+                    20,
+                    18
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "bridge-motorway-link-casing_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "bridge"
+              ],
+              [
+                "==",
+                "class",
+                "motorway_link"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-opacity": 1,
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    12,
+                    1
+                  ],
+                  [
+                    13,
+                    3
+                  ],
+                  [
+                    14,
+                    4
+                  ],
+                  [
+                    20,
+                    15
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "bridge-link-casing_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "bridge"
+              ],
+              [
+                "in",
+                "class",
+                "primary_link",
+                "secondary_link",
+                "tertiary_link",
+                "trunk_link"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-opacity": 1,
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    12,
+                    1
+                  ],
+                  [
+                    13,
+                    3
+                  ],
+                  [
+                    14,
+                    4
+                  ],
+                  [
+                    20,
+                    15
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "bridge-secondary-tertiary-casing_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "bridge"
+              ],
+              [
+                "in",
+                "class",
+                "secondary",
+                "tertiary"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-opacity": 1,
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    8,
+                    1.5
+                  ],
+                  [
+                    20,
+                    28
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "bridge-trunk-primary-casing_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "bridge"
+              ],
+              [
+                "in",
+                "class",
+                "primary",
+                "trunk"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "hsl(28, 76%, 67%)",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    5,
+                    0.4
+                  ],
+                  [
+                    6,
+                    0.6
+                  ],
+                  [
+                    7,
+                    1.5
+                  ],
+                  [
+                    20,
+                    26
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "bridge-motorway-casing_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "bridge"
+              ],
+              [
+                "==",
+                "class",
+                "motorway"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#e9ac77",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    5,
+                    0.4
+                  ],
+                  [
+                    6,
+                    0.6
+                  ],
+                  [
+                    7,
+                    1.5
+                  ],
+                  [
+                    20,
+                    22
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "bridge-path-casing_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "$type",
+                "LineString"
+              ],
+              [
+                "all",
+                [
+                  "==",
+                  "brunnel",
+                  "bridge"
+                ],
+                [
+                  "==",
+                  "class",
+                  "path"
+                ]
+              ]
+            ],
+            "paint": {
+              "line-color": "#f8f4f0",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    15,
+                    1.2
+                  ],
+                  [
+                    20,
+                    18
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "bridge-path_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "$type",
+                "LineString"
+              ],
+              [
+                "all",
+                [
+                  "==",
+                  "brunnel",
+                  "bridge"
+                ],
+                [
+                  "==",
+                  "class",
+                  "path"
+                ]
+              ]
+            ],
+            "paint": {
+              "line-color": "#cba",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    15,
+                    1.2
+                  ],
+                  [
+                    20,
+                    4
+                  ]
+                ]
+              },
+              "line-dasharray": [
+                1.5,
+                0.75
+              ]
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "bridge-motorway-link_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "bridge"
+              ],
+              [
+                "==",
+                "class",
+                "motorway_link"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#fc8",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    12.5,
+                    0
+                  ],
+                  [
+                    13,
+                    1.5
+                  ],
+                  [
+                    14,
+                    2.5
+                  ],
+                  [
+                    20,
+                    11.5
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "bridge-motorway_allroads_wegen",
+            "type": "line",
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "minzoom": 4,
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "bridge"
+              ],
+              [
+                "==",
+                "class",
+                "motorway"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#fc8",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    6.5,
+                    0
+                  ],
+                  [
+                    7,
+                    0.5
+                  ],
+                  [
+                    20,
+                    18
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "bridge-link_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "bridge"
+              ],
+              [
+                "in",
+                "class",
+                "primary_link",
+                "secondary_link",
+                "tertiary_link",
+                "trunk_link"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#fea",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    12.5,
+                    0
+                  ],
+                  [
+                    13,
+                    1.5
+                  ],
+                  [
+                    14,
+                    2.5
+                  ],
+                  [
+                    20,
+                    11.5
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "bridge-secondary-tertiary_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "bridge"
+              ],
+              [
+                "in",
+                "class",
+                "secondary",
+                "tertiary"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#fea",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    6.5,
+                    0
+                  ],
+                  [
+                    7,
+                    0.5
+                  ],
+                  [
+                    20,
+                    20
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "bridge-trunk-primary_allroads_wegen",
+            "type": "line",
+            "minzoom": 4,
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "brunnel",
+                "bridge"
+              ],
+              [
+                "in",
+                "class",
+                "primary",
+                "trunk"
+              ]
+            ],
+            "layout": {
+              "line-join": "round"
+            },
+            "paint": {
+              "line-color": "#fea",
+              "line-width": {
+                "base": 1.2,
+                "stops": [
+                  [
+                    6.5,
+                    0
+                  ],
+                  [
+                    7,
+                    0.5
+                  ],
+                  [
+                    20,
+                    18
+                  ]
+                ]
+              }
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "road_oneway_allroads_wegen",
+            "type": "symbol",
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "minzoom": 15,
+            "filter": [
+              "all",
+              [
+                "==",
+                "oneway",
+                1
+              ],
+              [
+                "in",
+                "class",
+                "motorway",
+                "trunk",
+                "primary",
+                "secondary",
+                "tertiary",
+                "minor",
+                "service"
+              ]
+            ],
+            "layout": {
+              "symbol-placement": "line",
+              "icon-image": "oneway",
+              "symbol-spacing": 75,
+              "icon-padding": 2,
+              "icon-rotation-alignment": "map",
+              "icon-rotate": 90,
+              "icon-size": {
+                "stops": [
+                  [
+                    15,
+                    0.5
+                  ],
+                  [
+                    19,
+                    1
+                  ]
+                ]
+              }
+            },
+            "paint": {
+              "icon-opacity": 0.5
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "imageData": [],
+              "boundspos": ""
+            }
+          },
+          {
+            "id": "road_oneway_opposite_allroads_wegen",
+            "type": "symbol",
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "minzoom": 15,
+            "filter": [
+              "all",
+              [
+                "==",
+                "oneway",
+                -1
+              ],
+              [
+                "in",
+                "class",
+                "motorway",
+                "trunk",
+                "primary",
+                "secondary",
+                "tertiary",
+                "minor",
+                "service"
+              ]
+            ],
+            "layout": {
+              "symbol-placement": "line",
+              "icon-image": "oneway",
+              "symbol-spacing": 75,
+              "icon-padding": 2,
+              "icon-rotation-alignment": "map",
+              "icon-rotate": -90,
+              "icon-size": {
+                "stops": [
+                  [
+                    15,
+                    0.5
+                  ],
+                  [
+                    19,
+                    1
+                  ]
+                ]
+              }
+            },
+            "paint": {
+              "icon-opacity": 0.5
+            },
+            "metadata": {
+              "styletitle": "Wegen",
+              "abstract": "Laat je ontwerp niet teveel afhangen van deze bestaande wegen, wees creatief!",
+              "styleid": "all_roads_allroads_wegen",
+              "userlayer": true,
+              "imageData": [],
+              "boundspos": ""
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Wegen",
+          "styleid": "all_roads_allroads_wegen",
+          "styletitle": "Wegen",
+          "reference": false,
+          "label": "Wegen"
+        }
+      },
+      {
+        "id": "osm-bright-rail",
+        "title": "Spoorwegen",
+        "type": "style",
+        "sources": {
+          "openmaptiles": {
+            "type": "vector",
+            "url": "https://saturnus.geodan.nl/openmaptiles/data/v3.json"
+          }
+        },
+        "layers": [
+          {
+            "id": "Spoorwegen",
+            "type": "line",
+            "minzoom": 10,
+            "metadata": {
+              "mapbox:group": "1444849345966.4436",
+              "abstract": "Spoorwegen zullen in de toekomst belangrijk blijven. Houd dus rekening met deze infrastructuur.",
+              "styletitle": "Spoorwegen",
+              "styleid": "osm-bright-rail",
+              "userlayer": true,
+              "boundspos": ""
+            },
+            "source": "openmaptiles",
+            "source-layer": "transportation",
+            "filter": [
+              "all",
+              [
+                "==",
+                "$type",
+                "LineString"
+              ],
+              [
+                "all",
+                [
+                  "!has",
+                  "service"
+                ],
+                [
+                  "!in",
+                  "brunnel",
+                  "bridge",
+                  "tunnel"
+                ],
+                [
+                  "==",
+                  "class",
+                  "rail"
+                ]
+              ]
+            ],
+            "paint": {
+              "line-color": "#673AB7",
+              "line-width": {
+                "base": 1.4,
+                "stops": [
+                  [
+                    14,
+                    3
+                  ],
+                  [
+                    15,
+                    2.5
+                  ],
+                  [
+                    20,
+                    2
+                  ]
+                ]
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "title": "Spoorwegen",
+          "abstract": "Spoorwegen zullen in de toekomst belangrijk blijven. Houdt dus rekening met deze infrastructuur.",
+          "styleid": "osm-bright-rail",
+          "styletitle": "Spoorwegen",
+          "reference": false,
+          "label": "Spoorwegen"
+        }
+      },
+      {
+        "id": "hoogteahn-new-20231210",
+        "title": "Hoogte (AHN)",
+        "type": "raster",
+        "source": "hoogteahn-new-20231210-source",
+        "minzoom": 0,
+        "metadata": {
+          "swatch": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAnUlEQVR4AazNoQrCUBSA4XOu14toEecFBxZBDUabyeQTCGIwCQaDTRBfQIvBaLOsDJRp8Dl8gcVhEsTBGBu7nNVtZWV//uBnkFMBoPFaTKW52WnW+iCfq2X2yLir31T1fxQY7PGnXaS5nSURK/m1qK2/8Ty+wmRk8M7g0U0B9eFhJazTsEx0ajpo9G0rDcgjx22pewD4FTDvCbCTIAYAAP//sfTyoQAAAAZJREFUAwDv2CvKtiWITwAAAABJRU5ErkJggg==",
+          "legendurl": "https://mapserver.edugis.nl/legends/nederland/ahn-nederland1.png",
+          "getFeatureInfoUrl": "https://tiles.edugis.nl/mapproxy/ahn_pdok/service?layers=dsm_05m&query_layers=dsm_05m&service=WMS&request=GetFeatureInfo&version=1.1.1",
+          "getFeatureInfoFormat": "application/json",
+          "attributes": {
+            "translations": [
+              {
+                "name": "value_list",
+                "translation": "hoogte (NAP)",
+                "unit": " m",
+                "decimals": 2
+              }
+            ]
+          },
+          "abstract": "Web Map Service (WMS) van het Actueel Hoogtebestand Nederland (AHN). Het AHN is de digitale hoogtekaart voor heel Nederland. Het bevat gedetailleerde en precieze hoogtegegevens met minimaal tien hoogtemetingen per vierkante meter. AHN is een samenwerking van de provincies, Rijksoverheid en de waterschappen. De hoogte wordt gemeten met laseraltimetrie: een techniek waarbij een vliegtuig met een laserstraal het aardoppervlak aftast. Het huidige AHN is versie 4. Deze versie is ingewonnen over de jaren 2020, 2021 en 2022. Voor meer informatie over het AHN zie https://ahn.nl. In deze service vind je AHN rasterbestanden met een resolutie van 0,5 meter. Het AHN DSM is bedoeld als ruw bestand, waarbij alle punten behalve die geclassificeerd als 'water' tot een raster zijn herbemonsterd op basis van een Squared IDW methode. Er zijn geen verdere bewerkingen uitgevoerd.",
+          "label": "Hoogte (AHN)"
+        }
+      },
+      {
+        "id": "ce2739d0-8f8f-4c41-862a-6349b3a4ddca",
+        "title": "Grondsoorten",
+        "type": "style",
+        "sources": {
+          "source": {
+            "type": "vector",
+            "tiles": [
+              "https://tiles.edugis.nl/data/edugis.grondsoortenkaart/mvt/{z}/{x}/{y}?geom_column=geom&columns=grondsoortnaam&include_nulls=0"
+            ],
+            "bounds": [
+              3.35857082748342,
+              50.7505785435136,
+              7.22776217823428,
+              53.5535903945444
+            ]
+          }
+        },
+        "layers": [
+          {
+            "id": "ce2739d0-8f8f-4c41-862a-6349b3a4ddca-layer",
+            "type": "fill",
+            "source": "source",
+            "source-layer": "edugis.grondsoortenkaart",
+            "paint": {
+              "fill-color": [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "grondsoortnaam"
+                  ],
+                  "zware zavel"
+                ],
+                "rgb(147,173,46)",
+                [
+                  "==",
+                  [
+                    "get",
+                    "grondsoortnaam"
+                  ],
+                  "lichte zavel"
+                ],
+                "rgb(162,255,161)",
+                [
+                  "==",
+                  [
+                    "get",
+                    "grondsoortnaam"
+                  ],
+                  "zand"
+                ],
+                "rgb(242,198,93)",
+                [
+                  "==",
+                  [
+                    "get",
+                    "grondsoortnaam"
+                  ],
+                  "lichte klei"
+                ],
+                "rgb(60,106,0)",
+                [
+                  "==",
+                  [
+                    "get",
+                    "grondsoortnaam"
+                  ],
+                  "veen"
+                ],
+                "rgb(223,123,187)",
+                [
+                  "==",
+                  [
+                    "get",
+                    "grondsoortnaam"
+                  ],
+                  "bebouwd"
+                ],
+                "rgb(211,209,212)",
+                [
+                  "==",
+                  [
+                    "get",
+                    "grondsoortnaam"
+                  ],
+                  "zware klei"
+                ],
+                "rgb(11,126,129)",
+                [
+                  "==",
+                  [
+                    "get",
+                    "grondsoortnaam"
+                  ],
+                  "leem"
+                ],
+                "rgb(250,0,0)",
+                "#000000"
+              ],
+              "fill-opacity": 0.6,
+              "fill-outline-color": [
+                "interpolate-lab",
+                [
+                  "linear"
+                ],
+                [
+                  "zoom"
+                ],
+                7,
+                "rgba(255,255,255,0)",
+                20,
+                "rgba(0,0,0,1)"
+              ]
+            }
+          }
+        ],
+        "metadata": {
+          "abstract": "Zavel is een mengsel van zand en klei. Hoe meer kleideeltjes, hoe 'zwaarder' de zavel.",
+          "label": "Grondsoorten"
+        }
+      },
+      {
+        "id": "nl2100",
+        "title": "Nederland in 2120",
+        "type": "raster",
+        "source": "nl2100-source",
+        "metadata": {
+          "swatch": "#96a989",
+          "title": "Nederland in 2120",
+          "abstract": "Een mogelijke kaart van een natuurinclusief Nederland in 2120. Getekend op nationale schaal. Wat gebeurt er als je inzoomt?",
+          "reference": false,
+          "userlayer": true,
+          "label": "Nederland in 2120"
+        }
+      },
+      {
+        "id": "esriworldimagery",
+        "title": "Luchtfoto | ESRI World Imagery",
+        "type": "raster",
+        "source": "esriworldimagery-source",
+        "metadata": {
+          "swatch": "#596138",
+          "reference": true,
+          "title": "Luchtfoto (ESRI World Imagery)",
+          "abstract": "Deze luchtfoto's helpen bij het begrijpen van de huidige situatie. Onderzoek je onderzoeksgebied heel aandachtig.",
+          "userlayer": true,
+          "label": "Luchtfoto | ESRI World Imagery"
+        }
+      }
+    ]
+  },
+  "state": {
+    "activeBackground": "esriworldimagery",
+    "activeLayers": [
+      {
+        "ref": "esriworldimagery",
+        "visible": true
+      },
+      {
+        "ref": "57e1ac3a-102c-41b9-b6c1-a4a3176e86ea",
+        "visible": true
+      }
+    ],
+    "activeExclusiveLayers": {
+      "basemap": "esriworldimagery"
+    }
+  },
+  "tools": {
+    "mainToolbar": {
+      "type": "toolbar",
+      "enabled": true,
+      "position": "top-left",
+      "orientation": "vertical",
+      "panel": {
+        "enabled": true,
+        "position": "after"
+      },
+      "items": [
+        {
+          "id": "search",
+          "type": "search",
+          "enabled": true,
+          "title": "Search",
+          "provider": "nominatim",
+          "attribution": "&copy; OpenStreetMap contributors | &copy; Nominatim"
+        },
+        {
+          "id": "layers",
+          "type": "layerTree",
+          "enabled": true,
+          "title": "Catalog",
+          "tree": [
+            {
+              "label": "Deelgebieden",
+              "layerId": "57e1ac3a-102c-41b9-b6c1-a4a3176e86ea",
+              "checked": true
+            },
+            {
+              "label": "Deelgebieden labels",
+              "layerId": "cc92a2f3-1f7e-432f-84e4-e554bad02e4e"
+            },
+            {
+              "label": "Plaatsnamen",
+              "layerId": "placenames-and-pois-poi"
+            },
+            {
+              "label": "Water",
+              "layerId": "osm-bright-water"
+            },
+            {
+              "label": "Dijken en dijkringen",
+              "layerId": "4eb259dc-f137-4a57-89e0-81dc9aad6b15"
+            },
+            {
+              "label": "Landgebruik",
+              "layerId": "8a9ed789-7fbf-487f-94fe-b410f7097f5c"
+            },
+            {
+              "label": "Gebouwen",
+              "layerId": "osm-bright-buildings-topo"
+            },
+            {
+              "label": "Wegen",
+              "layerId": "all-roads-allroads-wegen"
+            },
+            {
+              "label": "Spoorwegen",
+              "layerId": "osm-bright-rail"
+            },
+            {
+              "label": "Hoogte (AHN)",
+              "layerId": "hoogteahn-new-20231210"
+            },
+            {
+              "label": "Grondsoorten",
+              "layerId": "ce2739d0-8f8f-4c41-862a-6349b3a4ddca"
+            },
+            {
+              "label": "Nederland in 2120",
+              "layerId": "nl2100"
+            },
+            {
+              "label": "Achtergrondlagen",
+              "children": [
+                {
+                  "label": "Luchtfoto | ESRI World Imagery",
+                  "layerId": "esriworldimagery",
+                  "checked": true,
+                  "selectionGroup": "basemap"
+                }
+              ],
+              "selectionMode": "single",
+              "selectionGroup": "basemap",
+              "allowNone": false
+            }
+          ]
+        },
+        {
+          "id": "measure",
+          "type": "measure",
+          "enabled": true,
+          "title": "Measure"
+        },
+        {
+          "id": "info",
+          "type": "info",
+          "enabled": true,
+          "title": "Feature info"
+        },
+        {
+          "id": "3d",
+          "type": "3d",
+          "enabled": true,
+          "title": "3D"
+        },
+        {
+          "id": "draw",
+          "type": "draw",
+          "enabled": true,
+          "title": "Draw"
+        }
+      ]
+    },
+    "attribution": {
+      "type": "attributionControl",
+      "enabled": true,
+      "position": "edge-bottom-right"
+    },
+    "navigation": {
+      "type": "navigation",
+      "enabled": true,
+      "position": "bottom-right",
+      "direction": "vertical",
+      "orientation": "vertical"
+    },
+    "scale": {
+      "type": "scaleControl",
+      "enabled": true,
+      "position": "bottom-right",
+      "maxWidth": 140,
+      "margin": "0 0 5px 0"
+    },
+    "zoomLevel": {
+      "type": "zoomLevel",
+      "enabled": true,
+      "position": "bottom-left"
+    },
+    "spinner": {
+      "type": "spinner",
+      "enabled": true,
+      "position": "middle-center"
+    },
+    "legendToolbar": {
+      "type": "toolbar",
+      "enabled": true,
+      "position": "top-right",
+      "orientation": "vertical",
+      "tooltipPlacement": "left",
+      "panel": {
+        "enabled": true,
+        "position": "after",
+        "opened": false
+      },
+      "items": [
+        {
+          "id": "legend",
+          "type": "layerOverview",
+          "enabled": true,
+          "title": "Legend"
+        }
+      ]
+    }
+  }
+}
