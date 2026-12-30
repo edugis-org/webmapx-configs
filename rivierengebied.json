@@ -106,7 +106,7 @@
         "sources": {
           "source": {
             "type": "geojson",
-            "data": "https://kaart.edugis.nl/data/nederland/hoogwaterbescherming/Dijkringgebieden_2010_vlak.geo.json",
+            "data": "data/hoogwaterbescherming/Dijkringgebieden_2010_vlak.geojson",
             "attribution": "EduGIS"
           }
         },
@@ -176,7 +176,7 @@
         "sources": {
           "source": {
             "type": "geojson",
-            "data": "https://kaart.edugis.nl/data/nederland/hoogwaterbescherming/Dijkringgebieden_2010_lijn.geo.json",
+            "data": "data/hoogwaterbescherming/Dijkringgebieden_2010_lijn.geojson",
             "attribution": "EduGIS"
           }
         },
@@ -257,7 +257,7 @@
         "sources": {
           "source": {
             "type": "geojson",
-            "data": "https://kaart.edugis.nl/data/nederland/hoogwaterbescherming/Primaire_Waterkeringen_Overstromingskans.geo.json",
+            "data": "data/hoogwaterbescherming/Primaire_Waterkeringen_Overstromingskans.geojson",
             "attribution": "EduGIS"
           }
         },
@@ -340,7 +340,7 @@
         "sources": {
           "source": {
             "type": "geojson",
-            "data": "https://kaart.edugis.nl/data/nederland/hoogwaterbescherming/Veiligheidsoordeel_per_dijktraject.geo.json",
+            "data": "data/hoogwaterbescherming/Veiligheidsoordeel_per_dijktraject.geojson",
             "attribution": "EduGIS"
           }
         },
@@ -467,7 +467,7 @@
         "sources": {
           "source": {
             "type": "geojson",
-            "data": "https://kaart.edugis.nl/data/nederland/hoogwaterbescherming/Dijkvakken_HWBP_2024-2029.geo.json",
+            "data": "data/hoogwaterbescherming/Dijkvakken_HWBP_2024-2029.geojson",
             "attribution": "EduGIS"
           }
         },
